@@ -1,6 +1,6 @@
 # Project Salvation - FX paper trading
 
-Start: 2026-12-07 UTC | updated: 2026-12-22 08:56 UTC
+Start: 2026-12-07 UTC | updated: 2026-12-22 16:48 UTC
 All figures NET of costs (pips). CORE = researched pairs; EXTENDED = added pairs with assumed costs.
 Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.csv
 
@@ -36,7 +36,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 | REV_Z2                    |       20 |         50   |          19.41 |          -16.72 | 1.16 |            1.16 |              1.35 |         26.9 |
 | REV_SMART                 |       61 |         47.5 |          28.26 |          -22.1  | 1.28 |            1.16 |              1.84 |        112.2 |
 | REV_NOROLL                |       58 |         55.2 |          35.33 |          -21.94 | 1.61 |            1.98 |              9.66 |        560   |
-| ASIA_BREAKOUT_30_45       |       43 |         46.5 |          25.55 |          -22.66 | 1.13 |            0.98 |             -0.23 |        -10   |
+| ASIA_BREAKOUT_30_45       |       44 |         45.5 |          25.55 |          -23.04 | 1.11 |            0.92 |             -0.96 |        -42   |
 | BASELINE 50/50 (weighted) |      102 |         48   |          22.65 |          -20.27 | 1.12 |            1.03 |              0.35 |         35.5 |
 
 ## EXTENDED - total net pips at 2x costs
@@ -48,7 +48,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 | REV_Z2              |    -16.5 |
 | REV_SMART           |    -26.4 |
 | REV_NOROLL          |    428   |
-| ASIA_BREAKOUT_30_45 |   -100.7 |
+| ASIA_BREAKOUT_30_45 |   -134.7 |
 
 ## Total net pips by pair
 
@@ -60,7 +60,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 | AUDNZD |                  -6.5 |      -26.3 |        -21.4 |       -26.3 |     -6.2 |   164.2 |
 | AUDUSD |                 -14.1 |      -58.6 |        -59   |       -58.6 |    -54   |    99.7 |
 | CADCHF |                 -32.4 |       46.9 |         46.9 |        50.2 |    nan   |    17.5 |
-| CADJPY |                 -64   |      nan   |        nan   |       nan   |    nan   |   -96.9 |
+| CADJPY |                 -96   |      nan   |        nan   |       nan   |    nan   |   -96.9 |
 | CHFJPY |                   2.8 |      240.2 |        282.8 |        65.4 |    -65.3 |   218.3 |
 | EURAUD |                  42.8 |      -43.6 |        -43.6 |       -43.6 |    nan   |    38.4 |
 | EURCAD |                   0.9 |       53.9 |         59.8 |        53.9 |     17.1 |    -4.3 |
@@ -87,7 +87,7 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 
 | sleeve              |   MEAN |   STOP |   TARGET |   TIME |   WEEKEND |
 |:--------------------|-------:|-------:|---------:|-------:|----------:|
-| ASIA_BREAKOUT_30_45 |      0 |     13 |       11 |     26 |         0 |
+| ASIA_BREAKOUT_30_45 |      0 |     14 |       11 |     26 |         0 |
 | REVERSAL            |      0 |      0 |        0 |     75 |        12 |
 | REV_NOROLL          |      0 |      0 |        0 |     71 |        13 |
 | REV_SMART           |     12 |      3 |        0 |     61 |        12 |
@@ -100,5 +100,5 @@ Full decision log: logs/last_run.txt, logs/run_log_YYYY-MM.txt, logs/decisions.c
 |:--------|----------------------:|-----------:|-------------:|------------:|---------:|--------:|
 | 2026-12 |                   166 |     -256.6 |       -106.1 |      -275.5 |    -43.2 |   543.4 |
 
-## Open 4h positions: 28
+## Open 4h positions: 31
 (Asia breakout trades are recorded once each day completes, after 15:15 UTC.)

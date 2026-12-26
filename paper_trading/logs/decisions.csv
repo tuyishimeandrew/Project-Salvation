@@ -13523,3 +13523,7 @@ run_utc,pair,sleeve,group,bar_end_utc,verdict,detail
 2026-12-26 10:03,USDCHF,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
 2026-12-26 10:03,EURGBP,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
 2026-12-26 10:03,EURCHF,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 16:27,USDJPY,ASIA_BREAKOUT_30_45,CORE,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 16:27,USDCHF,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 16:27,EURGBP,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run
+2026-12-26 16:27,EURCHF,ASIA_BREAKOUT_30_45,EXTENDED,2026-12-25 00:00,WAITING,15m data for this day not published yet; retry next run

@@ -1,365 +1,195 @@
-===== RUN 2026-12-30 21:26 UTC =====
-Verdict counts: HOLD=101, NO_TRADE=204, PAPER_TRADE_CLOSED=6, PAPER_TRADE_OPENED=21
+===== RUN 2026-12-31 02:44 UTC =====
+Verdict counts: HOLD=28, NO_TRADE=112, PAPER_TRADE_CLOSED=21
 [DATA] requesting 1h Yahoo data for 28 pairs ...
-[DATA] EURUSD  1h rows=4258 last 1h=2026-12-30 21:00 | completed 4h bars=1101 last 4h close=2026-12-30 20:00 C=1.05988
-  2026-12-30 12:00 EURUSD  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 1.0609
-  2026-12-30 16:00 EURUSD  REVERSAL             HOLD                   LONG bar 1/3 | unrealised +12.4 pips gross | saw O=1.0609 H=1.06247 L=1.06 C=1.06213
-  2026-12-30 20:00 EURUSD  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -10.1 pips gross | saw O=1.06225 H=1.06225 L=1.05988 C=1.05988
-  2026-12-30 16:00 EURUSD  TREND                HOLD                   SHORT bar 15/30 | unrealised +60.1 pips gross | saw O=1.0609 H=1.06247 L=1.06 C=1.06213
-  2026-12-30 20:00 EURUSD  TREND                HOLD                   SHORT bar 16/30 | unrealised +82.6 pips gross | saw O=1.06225 H=1.06225 L=1.05988 C=1.05988
-  2026-12-30 16:00 EURUSD  REV_Z2               NO_TRADE               z=-1.13 inside +/-2.0 | saw O=1.0609 H=1.06247 L=1.06 C=1.06213
-  2026-12-30 20:00 EURUSD  REV_Z2               NO_TRADE               z=-0.74 inside +/-2.0 | saw O=1.06225 H=1.06225 L=1.05988 C=1.05988
-  2026-12-30 12:00 EURUSD  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 1.0609, stop 1.05736
-  2026-12-30 16:00 EURUSD  REV_SMART            HOLD                   LONG bar 1/3 | unrealised +12.4 pips gross | saw O=1.0609 H=1.06247 L=1.06 C=1.06213
-  2026-12-30 20:00 EURUSD  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -10.1 pips gross | saw O=1.06225 H=1.06225 L=1.05988 C=1.05988
-  2026-12-30 12:00 EURUSD  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 1.0609
-  2026-12-30 16:00 EURUSD  REV_NOROLL           HOLD                   LONG bar 1/3 | unrealised +12.4 pips gross | saw O=1.0609 H=1.06247 L=1.06 C=1.06213
-  2026-12-30 20:00 EURUSD  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -10.1 pips gross | saw O=1.06225 H=1.06225 L=1.05988 C=1.05988
-[DATA] GBPUSD  1h rows=4260 last 1h=2026-12-30 21:00 | completed 4h bars=1102 last 4h close=2026-12-30 20:00 C=1.26986
-  2026-12-30 12:00 GBPUSD  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 1.2706
-  2026-12-30 16:00 GBPUSD  REVERSAL             HOLD                   LONG bar 1/3 | unrealised +28.0 pips gross | saw O=1.2706 H=1.2738 L=1.26986 C=1.2734
-  2026-12-30 20:00 GBPUSD  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -7.4 pips gross | saw O=1.27335 H=1.27335 L=1.26986 C=1.26986
-  2026-12-30 16:00 GBPUSD  TREND                HOLD                   SHORT bar 15/30 | unrealised +26.6 pips gross | saw O=1.2706 H=1.2738 L=1.26986 C=1.2734
-  2026-12-30 20:00 GBPUSD  TREND                HOLD                   SHORT bar 16/30 | unrealised +62.1 pips gross | saw O=1.27335 H=1.27335 L=1.26986 C=1.26986
-  2026-12-30 12:00 GBPUSD  REV_Z2               PAPER_TRADE_OPENED     LONG at bar open 1.2706
-  2026-12-30 16:00 GBPUSD  REV_Z2               HOLD                   LONG bar 1/3 | unrealised +28.0 pips gross | saw O=1.2706 H=1.2738 L=1.26986 C=1.2734
-  2026-12-30 20:00 GBPUSD  REV_Z2               HOLD                   LONG bar 2/3 | unrealised -7.4 pips gross | saw O=1.27335 H=1.27335 L=1.26986 C=1.26986
-  2026-12-30 12:00 GBPUSD  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 1.2706, stop 1.26584
-  2026-12-30 16:00 GBPUSD  REV_SMART            HOLD                   LONG bar 1/3 | unrealised +28.0 pips gross | saw O=1.2706 H=1.2738 L=1.26986 C=1.2734
-  2026-12-30 20:00 GBPUSD  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -7.4 pips gross | saw O=1.27335 H=1.27335 L=1.26986 C=1.26986
-  2026-12-30 12:00 GBPUSD  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 1.2706
-  2026-12-30 16:00 GBPUSD  REV_NOROLL           HOLD                   LONG bar 1/3 | unrealised +28.0 pips gross | saw O=1.2706 H=1.2738 L=1.26986 C=1.2734
-  2026-12-30 20:00 GBPUSD  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -7.4 pips gross | saw O=1.27335 H=1.27335 L=1.26986 C=1.26986
-[DATA] AUDUSD  1h rows=4278 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.64712
-  2026-12-30 16:00 AUDUSD  REVERSAL             NO_TRADE               z=-0.85 inside +/-1.5 | saw O=0.64817 H=0.64885 L=0.64746 C=0.64885
-  2026-12-30 20:00 AUDUSD  REVERSAL             NO_TRADE               z=-0.86 inside +/-1.5 | saw O=0.64893 H=0.64893 L=0.64708 C=0.64712
-  2026-12-30 16:00 AUDUSD  TREND                HOLD                   SHORT bar 15/30 | unrealised +5.5 pips gross | saw O=0.64817 H=0.64885 L=0.64746 C=0.64885
-  2026-12-30 20:00 AUDUSD  TREND                HOLD                   SHORT bar 16/30 | unrealised +22.7 pips gross | saw O=0.64893 H=0.64893 L=0.64708 C=0.64712
-  2026-12-30 16:00 AUDUSD  REV_Z2               NO_TRADE               z=-0.85 inside +/-2.0 | saw O=0.64817 H=0.64885 L=0.64746 C=0.64885
-  2026-12-30 20:00 AUDUSD  REV_Z2               NO_TRADE               z=-0.86 inside +/-2.0 | saw O=0.64893 H=0.64893 L=0.64708 C=0.64712
-  2026-12-30 16:00 AUDUSD  REV_SMART            NO_TRADE               z=-0.85 inside +/-1.5 | saw O=0.64817 H=0.64885 L=0.64746 C=0.64885
-  2026-12-30 20:00 AUDUSD  REV_SMART            NO_TRADE               z=-0.86 inside +/-1.5 | saw O=0.64893 H=0.64893 L=0.64708 C=0.64712
-  2026-12-30 16:00 AUDUSD  REV_NOROLL           NO_TRADE               z=-0.85 inside +/-1.5 | saw O=0.64817 H=0.64885 L=0.64746 C=0.64885
-  2026-12-30 20:00 AUDUSD  REV_NOROLL           NO_TRADE               z=-0.86 inside +/-1.5 | saw O=0.64893 H=0.64893 L=0.64708 C=0.64712
-[DATA] NZDUSD  1h rows=4273 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.53479
-  2026-12-30 16:00 NZDUSD  REVERSAL             NO_TRADE               z=-0.31 inside +/-1.5 | saw O=0.53559 H=0.53683 L=0.53496 C=0.53668
-  2026-12-30 20:00 NZDUSD  REVERSAL             NO_TRADE               z=-0.65 inside +/-1.5 | saw O=0.53668 H=0.53668 L=0.53479 C=0.53479
-  2026-12-30 16:00 NZDUSD  TREND                HOLD                   SHORT bar 15/30 | unrealised +2.6 pips gross | saw O=0.53559 H=0.53683 L=0.53496 C=0.53668
-  2026-12-30 20:00 NZDUSD  TREND                HOLD                   SHORT bar 16/30 | unrealised +21.5 pips gross | saw O=0.53668 H=0.53668 L=0.53479 C=0.53479
-  2026-12-30 16:00 NZDUSD  REV_Z2               NO_TRADE               z=-0.31 inside +/-2.0 | saw O=0.53559 H=0.53683 L=0.53496 C=0.53668
-  2026-12-30 20:00 NZDUSD  REV_Z2               NO_TRADE               z=-0.65 inside +/-2.0 | saw O=0.53668 H=0.53668 L=0.53479 C=0.53479
-  2026-12-30 16:00 NZDUSD  REV_SMART            NO_TRADE               z=-0.31 inside +/-1.5 | saw O=0.53559 H=0.53683 L=0.53496 C=0.53668
-  2026-12-30 20:00 NZDUSD  REV_SMART            NO_TRADE               z=-0.65 inside +/-1.5 | saw O=0.53668 H=0.53668 L=0.53479 C=0.53479
-  2026-12-30 16:00 NZDUSD  REV_NOROLL           NO_TRADE               z=-0.31 inside +/-1.5 | saw O=0.53559 H=0.53683 L=0.53496 C=0.53668
-  2026-12-30 20:00 NZDUSD  REV_NOROLL           NO_TRADE               z=-0.65 inside +/-1.5 | saw O=0.53668 H=0.53668 L=0.53479 C=0.53479
-[DATA] USDJPY  1h rows=4236 last 1h=2026-12-30 21:00 | completed 4h bars=1101 last 4h close=2026-12-30 20:00 C=162.396
-  2026-12-30 16:00 USDJPY  REVERSAL             NO_TRADE               z=-0.87 inside +/-1.5 | saw O=162.463 H=162.579 L=162.217 C=162.268
-  2026-12-30 20:00 USDJPY  REVERSAL             NO_TRADE               z=-0.76 inside +/-1.5 | saw O=162.273 H=162.461 L=162.185 C=162.396
-  2026-12-30 16:00 USDJPY  TREND                HOLD                   LONG bar 11/30 | unrealised -35.0 pips gross | saw O=162.463 H=162.579 L=162.217 C=162.268
-  2026-12-30 20:00 USDJPY  TREND                HOLD                   LONG bar 12/30 | unrealised -22.2 pips gross | saw O=162.273 H=162.461 L=162.185 C=162.396
-  2026-12-30 16:00 USDJPY  REV_Z2               NO_TRADE               z=-0.87 inside +/-2.0 | saw O=162.463 H=162.579 L=162.217 C=162.268
-  2026-12-30 20:00 USDJPY  REV_Z2               NO_TRADE               z=-0.76 inside +/-2.0 | saw O=162.273 H=162.461 L=162.185 C=162.396
-  2026-12-30 16:00 USDJPY  REV_SMART            NO_TRADE               z=-0.87 inside +/-1.5 | saw O=162.463 H=162.579 L=162.217 C=162.268
-  2026-12-30 20:00 USDJPY  REV_SMART            NO_TRADE               z=-0.76 inside +/-1.5 | saw O=162.273 H=162.461 L=162.185 C=162.396
-  2026-12-30 16:00 USDJPY  REV_NOROLL           NO_TRADE               z=-0.87 inside +/-1.5 | saw O=162.463 H=162.579 L=162.217 C=162.268
-  2026-12-30 20:00 USDJPY  REV_NOROLL           NO_TRADE               z=-0.76 inside +/-1.5 | saw O=162.273 H=162.461 L=162.185 C=162.396
-[DATA] USDCHF  1h rows=4237 last 1h=2026-12-30 21:00 | completed 4h bars=1100 last 4h close=2026-12-30 20:00 C=0.86895
-  2026-12-30 16:00 USDCHF  REVERSAL             NO_TRADE               z=+0.03 inside +/-1.5 | saw O=0.86861 H=0.86914 L=0.8663 C=0.86637
-  2026-12-30 20:00 USDCHF  REVERSAL             NO_TRADE               z=+0.07 inside +/-1.5 | saw O=0.86639 H=0.869 L=0.86629 C=0.86895
-  2026-12-30 16:00 USDCHF  TREND                HOLD                   LONG bar 10/30 | unrealised +16.5 pips gross | saw O=0.86861 H=0.86914 L=0.8663 C=0.86637
-  2026-12-30 20:00 USDCHF  TREND                HOLD                   LONG bar 11/30 | unrealised +42.3 pips gross | saw O=0.86639 H=0.869 L=0.86629 C=0.86895
-  2026-12-30 16:00 USDCHF  REV_Z2               NO_TRADE               z=+0.03 inside +/-2.0 | saw O=0.86861 H=0.86914 L=0.8663 C=0.86637
-  2026-12-30 20:00 USDCHF  REV_Z2               NO_TRADE               z=+0.07 inside +/-2.0 | saw O=0.86639 H=0.869 L=0.86629 C=0.86895
-  2026-12-30 16:00 USDCHF  REV_SMART            NO_TRADE               z=+0.03 inside +/-1.5 | saw O=0.86861 H=0.86914 L=0.8663 C=0.86637
-  2026-12-30 20:00 USDCHF  REV_SMART            NO_TRADE               z=+0.07 inside +/-1.5 | saw O=0.86639 H=0.869 L=0.86629 C=0.86895
-  2026-12-30 16:00 USDCHF  REV_NOROLL           NO_TRADE               z=+0.03 inside +/-1.5 | saw O=0.86861 H=0.86914 L=0.8663 C=0.86637
-  2026-12-30 20:00 USDCHF  REV_NOROLL           NO_TRADE               z=+0.07 inside +/-1.5 | saw O=0.86639 H=0.869 L=0.86629 C=0.86895
-[DATA] USDCAD  1h rows=4283 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.44313
-  2026-12-30 16:00 USDCAD  REVERSAL             NO_TRADE               z=+0.03 inside +/-1.5 | saw O=1.44357 H=1.4444 L=1.4392 C=1.43966
-  2026-12-30 20:00 USDCAD  REVERSAL             NO_TRADE               z=+0.48 inside +/-1.5 | saw O=1.43971 H=1.44398 L=1.4391 C=1.44313
-  2026-12-30 16:00 USDCAD  TREND                HOLD                   LONG bar 15/30 | unrealised +37.9 pips gross | saw O=1.44357 H=1.4444 L=1.4392 C=1.43966
-  2026-12-30 20:00 USDCAD  TREND                HOLD                   LONG bar 16/30 | unrealised +72.6 pips gross | saw O=1.43971 H=1.44398 L=1.4391 C=1.44313
-  2026-12-30 16:00 USDCAD  REV_Z2               NO_TRADE               z=+0.03 inside +/-2.0 | saw O=1.44357 H=1.4444 L=1.4392 C=1.43966
-  2026-12-30 20:00 USDCAD  REV_Z2               NO_TRADE               z=+0.48 inside +/-2.0 | saw O=1.43971 H=1.44398 L=1.4391 C=1.44313
-  2026-12-30 16:00 USDCAD  REV_SMART            NO_TRADE               z=+0.03 inside +/-1.5 | saw O=1.44357 H=1.4444 L=1.4392 C=1.43966
-  2026-12-30 20:00 USDCAD  REV_SMART            NO_TRADE               z=+0.48 inside +/-1.5 | saw O=1.43971 H=1.44398 L=1.4391 C=1.44313
-  2026-12-30 16:00 USDCAD  REV_NOROLL           NO_TRADE               z=+0.03 inside +/-1.5 | saw O=1.44357 H=1.4444 L=1.4392 C=1.43966
-  2026-12-30 20:00 USDCAD  REV_NOROLL           NO_TRADE               z=+0.48 inside +/-1.5 | saw O=1.43971 H=1.44398 L=1.4391 C=1.44313
-[DATA] EURGBP  1h rows=4262 last 1h=2026-12-30 21:00 | completed 4h bars=1101 last 4h close=2026-12-30 20:00 C=0.8344
-  2026-12-30 16:00 EURGBP  REVERSAL             NO_TRADE               z=-0.24 inside +/-1.5 | saw O=0.83466 H=0.8348 L=0.83352 C=0.83396
-  2026-12-30 20:00 EURGBP  REVERSAL             NO_TRADE               z=-0.10 inside +/-1.5 | saw O=0.83396 H=0.83474 L=0.8339 C=0.8344
-  2026-12-30 16:00 EURGBP  TREND                HOLD                   LONG bar 11/30 | unrealised -13.7 pips gross | saw O=0.83466 H=0.8348 L=0.83352 C=0.83396
-  2026-12-30 20:00 EURGBP  TREND                HOLD                   LONG bar 12/30 | unrealised -9.3 pips gross | saw O=0.83396 H=0.83474 L=0.8339 C=0.8344
-  2026-12-30 16:00 EURGBP  REV_Z2               NO_TRADE               z=-0.24 inside +/-2.0 | saw O=0.83466 H=0.8348 L=0.83352 C=0.83396
-  2026-12-30 20:00 EURGBP  REV_Z2               NO_TRADE               z=-0.10 inside +/-2.0 | saw O=0.83396 H=0.83474 L=0.8339 C=0.8344
-  2026-12-30 16:00 EURGBP  REV_SMART            NO_TRADE               z=-0.24 inside +/-1.5 | saw O=0.83466 H=0.8348 L=0.83352 C=0.83396
-  2026-12-30 20:00 EURGBP  REV_SMART            NO_TRADE               z=-0.10 inside +/-1.5 | saw O=0.83396 H=0.83474 L=0.8339 C=0.8344
-  2026-12-30 16:00 EURGBP  REV_NOROLL           NO_TRADE               z=-0.24 inside +/-1.5 | saw O=0.83466 H=0.8348 L=0.83352 C=0.83396
-  2026-12-30 20:00 EURGBP  REV_NOROLL           NO_TRADE               z=-0.10 inside +/-1.5 | saw O=0.83396 H=0.83474 L=0.8339 C=0.8344
-[DATA] EURJPY  1h rows=4271 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=172.085
-  2026-12-30 12:00 EURJPY  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 172.32
-  2026-12-30 16:00 EURJPY  REVERSAL             HOLD                   LONG bar 1/3 | unrealised -0.5 pips gross | saw O=172.32 H=172.42 L=172.19 C=172.315
-  2026-12-30 20:00 EURJPY  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -23.5 pips gross | saw O=172.319 H=172.341 L=172.047 C=172.085
-  2026-12-30 16:00 EURJPY  TREND                HOLD                   SHORT bar 15/30 | unrealised +97.5 pips gross | saw O=172.32 H=172.42 L=172.19 C=172.315
-  2026-12-30 20:00 EURJPY  TREND                HOLD                   SHORT bar 16/30 | unrealised +120.5 pips gross | saw O=172.319 H=172.341 L=172.047 C=172.085
-  2026-12-30 12:00 EURJPY  REV_Z2               PAPER_TRADE_OPENED     LONG at bar open 172.32
-  2026-12-30 16:00 EURJPY  REV_Z2               HOLD                   LONG bar 1/3 | unrealised -0.5 pips gross | saw O=172.32 H=172.42 L=172.19 C=172.315
-  2026-12-30 20:00 EURJPY  REV_Z2               HOLD                   LONG bar 2/3 | unrealised -23.5 pips gross | saw O=172.319 H=172.341 L=172.047 C=172.085
-  2026-12-30 12:00 EURJPY  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 172.32, stop 171.536
-  2026-12-30 16:00 EURJPY  REV_SMART            HOLD                   LONG bar 1/3 | unrealised -0.5 pips gross | saw O=172.32 H=172.42 L=172.19 C=172.315
-  2026-12-30 20:00 EURJPY  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -23.5 pips gross | saw O=172.319 H=172.341 L=172.047 C=172.085
-  2026-12-30 12:00 EURJPY  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 172.32
-  2026-12-30 16:00 EURJPY  REV_NOROLL           HOLD                   LONG bar 1/3 | unrealised -0.5 pips gross | saw O=172.32 H=172.42 L=172.19 C=172.315
-  2026-12-30 20:00 EURJPY  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -23.5 pips gross | saw O=172.319 H=172.341 L=172.047 C=172.085
-[DATA] GBPJPY  1h rows=4259 last 1h=2026-12-30 21:00 | completed 4h bars=1102 last 4h close=2026-12-30 20:00 C=206.219
-  2026-12-30 16:00 GBPJPY  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -5.9 pips gross | saw O=206.432 H=206.78 L=206.345 C=206.611
-  2026-12-30 20:00 GBPJPY  REVERSAL             PAPER_TRADE_CLOSED     TIME at 206.219 after 3 bars | gross -45.1 | cost 2.2 | NET -47.3 pips | saw O=206.615 H=206.641 L=206.114 C=206.219
-  2026-12-30 20:00 GBPJPY  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
-  2026-12-30 16:00 GBPJPY  TREND                HOLD                   SHORT bar 15/30 | unrealised +44.3 pips gross | saw O=206.432 H=206.78 L=206.345 C=206.611
-  2026-12-30 20:00 GBPJPY  TREND                HOLD                   SHORT bar 16/30 | unrealised +83.5 pips gross | saw O=206.615 H=206.641 L=206.114 C=206.219
-  2026-12-30 12:00 GBPJPY  REV_Z2               PAPER_TRADE_OPENED     LONG at bar open 206.432
-  2026-12-30 16:00 GBPJPY  REV_Z2               HOLD                   LONG bar 1/3 | unrealised +17.9 pips gross | saw O=206.432 H=206.78 L=206.345 C=206.611
-  2026-12-30 20:00 GBPJPY  REV_Z2               HOLD                   LONG bar 2/3 | unrealised -21.3 pips gross | saw O=206.615 H=206.641 L=206.114 C=206.219
-  2026-12-30 16:00 GBPJPY  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -5.9 pips gross | saw O=206.432 H=206.78 L=206.345 C=206.611
-  2026-12-30 20:00 GBPJPY  REV_SMART            PAPER_TRADE_CLOSED     TIME at 206.219 after 3 bars | gross -45.1 | cost 2.2 | NET -47.3 pips | saw O=206.615 H=206.641 L=206.114 C=206.219
-  2026-12-30 20:00 GBPJPY  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
-  2026-12-30 16:00 GBPJPY  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -5.9 pips gross | saw O=206.432 H=206.78 L=206.345 C=206.611
-  2026-12-30 20:00 GBPJPY  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 206.219 after 3 bars | gross -45.1 | cost 2.2 | NET -47.3 pips | saw O=206.615 H=206.641 L=206.114 C=206.219
-  2026-12-30 20:00 GBPJPY  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
-[DATA] AUDJPY  1h rows=4260 last 1h=2026-12-30 21:00 | completed 4h bars=1102 last 4h close=2026-12-30 20:00 C=105.049
-  2026-12-30 12:00 AUDJPY  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 105.259
-  2026-12-30 16:00 AUDJPY  REVERSAL             HOLD                   LONG bar 1/3 | unrealised -0.1 pips gross | saw O=105.259 H=105.339 L=105.08 C=105.258
-  2026-12-30 20:00 AUDJPY  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -21.0 pips gross | saw O=105.258 H=105.29 L=104.983 C=105.049
-  2026-12-30 16:00 AUDJPY  TREND                HOLD                   SHORT bar 15/30 | unrealised +8.0 pips gross | saw O=105.259 H=105.339 L=105.08 C=105.258
-  2026-12-30 20:00 AUDJPY  TREND                HOLD                   SHORT bar 16/30 | unrealised +28.9 pips gross | saw O=105.258 H=105.29 L=104.983 C=105.049
-  2026-12-30 16:00 AUDJPY  REV_Z2               NO_TRADE               z=-1.39 inside +/-2.0 | saw O=105.259 H=105.339 L=105.08 C=105.258
-  2026-12-30 20:00 AUDJPY  REV_Z2               NO_TRADE               z=-1.40 inside +/-2.0 | saw O=105.258 H=105.29 L=104.983 C=105.049
-  2026-12-30 12:00 AUDJPY  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 105.259, stop 104.678
-  2026-12-30 16:00 AUDJPY  REV_SMART            HOLD                   LONG bar 1/3 | unrealised -0.1 pips gross | saw O=105.259 H=105.339 L=105.08 C=105.258
-  2026-12-30 20:00 AUDJPY  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -21.0 pips gross | saw O=105.258 H=105.29 L=104.983 C=105.049
-  2026-12-30 12:00 AUDJPY  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 105.259
-  2026-12-30 16:00 AUDJPY  REV_NOROLL           HOLD                   LONG bar 1/3 | unrealised -0.1 pips gross | saw O=105.259 H=105.339 L=105.08 C=105.258
-  2026-12-30 20:00 AUDJPY  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -21.0 pips gross | saw O=105.258 H=105.29 L=104.983 C=105.049
-[DATA] EURCHF  1h rows=4258 last 1h=2026-12-30 21:00 | completed 4h bars=1101 last 4h close=2026-12-30 20:00 C=0.92073
-  2026-12-30 16:00 EURCHF  REVERSAL             NO_TRADE               z=-1.30 inside +/-1.5 | saw O=0.92125 H=0.9215 L=0.91957 C=0.91996
-  2026-12-30 20:00 EURCHF  REVERSAL             NO_TRADE               z=-0.81 inside +/-1.5 | saw O=0.91998 H=0.9212 L=0.91952 C=0.92073
-  2026-12-30 16:00 EURCHF  TREND                HOLD                   SHORT bar 11/30 | unrealised +23.7 pips gross | saw O=0.92125 H=0.9215 L=0.91957 C=0.91996
-  2026-12-30 20:00 EURCHF  TREND                HOLD                   SHORT bar 12/30 | unrealised +16.0 pips gross | saw O=0.91998 H=0.9212 L=0.91952 C=0.92073
-  2026-12-30 16:00 EURCHF  REV_Z2               NO_TRADE               z=-1.30 inside +/-2.0 | saw O=0.92125 H=0.9215 L=0.91957 C=0.91996
-  2026-12-30 20:00 EURCHF  REV_Z2               NO_TRADE               z=-0.81 inside +/-2.0 | saw O=0.91998 H=0.9212 L=0.91952 C=0.92073
-  2026-12-30 16:00 EURCHF  REV_SMART            NO_TRADE               z=-1.30 inside +/-1.5 | saw O=0.92125 H=0.9215 L=0.91957 C=0.91996
-  2026-12-30 20:00 EURCHF  REV_SMART            NO_TRADE               z=-0.81 inside +/-1.5 | saw O=0.91998 H=0.9212 L=0.91952 C=0.92073
-  2026-12-30 16:00 EURCHF  REV_NOROLL           NO_TRADE               z=-1.30 inside +/-1.5 | saw O=0.92125 H=0.9215 L=0.91957 C=0.91996
-  2026-12-30 20:00 EURCHF  REV_NOROLL           NO_TRADE               z=-0.81 inside +/-1.5 | saw O=0.91998 H=0.9212 L=0.91952 C=0.92073
-[DATA] CADJPY  1h rows=4260 last 1h=2026-12-30 21:00 | completed 4h bars=1102 last 4h close=2026-12-30 20:00 C=112.552
-  2026-12-30 12:00 CADJPY  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 112.568
-  2026-12-30 16:00 CADJPY  REVERSAL             HOLD                   LONG bar 1/3 | unrealised +16.7 pips gross | saw O=112.568 H=112.755 L=112.499 C=112.735
-  2026-12-30 20:00 CADJPY  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -1.6 pips gross | saw O=112.736 H=112.768 L=112.421 C=112.552
-  2026-12-30 16:00 CADJPY  TREND                HOLD                   SHORT bar 15/30 | unrealised +24.5 pips gross | saw O=112.568 H=112.755 L=112.499 C=112.735
-  2026-12-30 20:00 CADJPY  TREND                HOLD                   SHORT bar 16/30 | unrealised +42.8 pips gross | saw O=112.736 H=112.768 L=112.421 C=112.552
-  2026-12-30 16:00 CADJPY  REV_Z2               NO_TRADE               z=-0.73 inside +/-2.0 | saw O=112.568 H=112.755 L=112.499 C=112.735
-  2026-12-30 20:00 CADJPY  REV_Z2               NO_TRADE               z=-1.04 inside +/-2.0 | saw O=112.736 H=112.768 L=112.421 C=112.552
-  2026-12-30 12:00 CADJPY  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 112.568, stop 111.984
-  2026-12-30 16:00 CADJPY  REV_SMART            HOLD                   LONG bar 1/3 | unrealised +16.7 pips gross | saw O=112.568 H=112.755 L=112.499 C=112.735
-  2026-12-30 20:00 CADJPY  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -1.6 pips gross | saw O=112.736 H=112.768 L=112.421 C=112.552
-  2026-12-30 12:00 CADJPY  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 112.568
-  2026-12-30 16:00 CADJPY  REV_NOROLL           HOLD                   LONG bar 1/3 | unrealised +16.7 pips gross | saw O=112.568 H=112.755 L=112.499 C=112.735
-  2026-12-30 20:00 CADJPY  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -1.6 pips gross | saw O=112.736 H=112.768 L=112.421 C=112.552
-[DATA] CHFJPY  1h rows=4259 last 1h=2026-12-30 21:00 | completed 4h bars=1102 last 4h close=2026-12-30 20:00 C=186.893
-  2026-12-30 12:00 CHFJPY  REVERSAL             PAPER_TRADE_OPENED     LONG at bar open 187.05
-  2026-12-30 16:00 CHFJPY  REVERSAL             HOLD                   LONG bar 1/3 | unrealised +25.7 pips gross | saw O=187.05 H=187.328 L=186.986 C=187.307
-  2026-12-30 20:00 CHFJPY  REVERSAL             HOLD                   LONG bar 2/3 | unrealised -15.7 pips gross | saw O=187.306 H=187.333 L=186.835 C=186.893
-  2026-12-30 16:00 CHFJPY  TREND                HOLD                   SHORT bar 15/30 | unrealised +38.9 pips gross | saw O=187.05 H=187.328 L=186.986 C=187.307
-  2026-12-30 20:00 CHFJPY  TREND                HOLD                   SHORT bar 16/30 | unrealised +80.3 pips gross | saw O=187.306 H=187.333 L=186.835 C=186.893
-  2026-12-30 16:00 CHFJPY  REV_Z2               NO_TRADE               z=-0.78 inside +/-2.0 | saw O=187.05 H=187.328 L=186.986 C=187.307
-  2026-12-30 20:00 CHFJPY  REV_Z2               NO_TRADE               z=-0.76 inside +/-2.0 | saw O=187.306 H=187.333 L=186.835 C=186.893
-  2026-12-30 12:00 CHFJPY  REV_SMART            PAPER_TRADE_OPENED     LONG at bar open 187.05, stop 186.086
-  2026-12-30 16:00 CHFJPY  REV_SMART            HOLD                   LONG bar 1/3 | unrealised +25.7 pips gross | saw O=187.05 H=187.328 L=186.986 C=187.307
-  2026-12-30 20:00 CHFJPY  REV_SMART            HOLD                   LONG bar 2/3 | unrealised -15.7 pips gross | saw O=187.306 H=187.333 L=186.835 C=186.893
-  2026-12-30 12:00 CHFJPY  REV_NOROLL           PAPER_TRADE_OPENED     LONG at bar open 187.05
-  2026-12-30 16:00 CHFJPY  REV_NOROLL           HOLD                   LONG bar 1/3 | unrealised +25.7 pips gross | saw O=187.05 H=187.328 L=186.986 C=187.307
-  2026-12-30 20:00 CHFJPY  REV_NOROLL           HOLD                   LONG bar 2/3 | unrealised -15.7 pips gross | saw O=187.306 H=187.333 L=186.835 C=186.893
-[DATA] NZDJPY  1h rows=4260 last 1h=2026-12-30 21:00 | completed 4h bars=1102 last 4h close=2026-12-30 20:00 C=86.812
-  2026-12-30 16:00 NZDJPY  REVERSAL             NO_TRADE               z=-0.79 inside +/-1.5 | saw O=86.964 H=87.119 L=86.891 C=87.06
-  2026-12-30 20:00 NZDJPY  REVERSAL             NO_TRADE               z=-1.04 inside +/-1.5 | saw O=87.062 H=87.078 L=86.764 C=86.812
-  2026-12-30 16:00 NZDJPY  TREND                HOLD                   LONG bar 15/30 | unrealised -5.8 pips gross | saw O=86.964 H=87.119 L=86.891 C=87.06
-  2026-12-30 20:00 NZDJPY  TREND                HOLD                   LONG bar 16/30 | unrealised -30.6 pips gross | saw O=87.062 H=87.078 L=86.764 C=86.812
-  2026-12-30 16:00 NZDJPY  REV_Z2               NO_TRADE               z=-0.79 inside +/-2.0 | saw O=86.964 H=87.119 L=86.891 C=87.06
-  2026-12-30 20:00 NZDJPY  REV_Z2               NO_TRADE               z=-1.04 inside +/-2.0 | saw O=87.062 H=87.078 L=86.764 C=86.812
-  2026-12-30 16:00 NZDJPY  REV_SMART            NO_TRADE               z=-0.79 inside +/-1.5 | saw O=86.964 H=87.119 L=86.891 C=87.06
-  2026-12-30 20:00 NZDJPY  REV_SMART            NO_TRADE               z=-1.04 inside +/-1.5 | saw O=87.062 H=87.078 L=86.764 C=86.812
-  2026-12-30 16:00 NZDJPY  REV_NOROLL           NO_TRADE               z=-0.79 inside +/-1.5 | saw O=86.964 H=87.119 L=86.891 C=87.06
-  2026-12-30 20:00 NZDJPY  REV_NOROLL           NO_TRADE               z=-1.04 inside +/-1.5 | saw O=87.062 H=87.078 L=86.764 C=86.812
-[DATA] EURAUD  1h rows=4273 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.63789
-  2026-12-30 16:00 EURAUD  REVERSAL             NO_TRADE               z=+0.01 inside +/-1.5 | saw O=1.6369 H=1.63947 L=1.63587 C=1.63692
-  2026-12-30 20:00 EURAUD  REVERSAL             NO_TRADE               z=+0.36 inside +/-1.5 | saw O=1.63692 H=1.63919 L=1.63635 C=1.63789
-  2026-12-30 16:00 EURAUD  TREND                HOLD                   LONG bar 15/30 | unrealised -79.8 pips gross | saw O=1.6369 H=1.63947 L=1.63587 C=1.63692
-  2026-12-30 20:00 EURAUD  TREND                HOLD                   LONG bar 16/30 | unrealised -70.1 pips gross | saw O=1.63692 H=1.63919 L=1.63635 C=1.63789
-  2026-12-30 16:00 EURAUD  REV_Z2               NO_TRADE               z=+0.01 inside +/-2.0 | saw O=1.6369 H=1.63947 L=1.63587 C=1.63692
-  2026-12-30 20:00 EURAUD  REV_Z2               NO_TRADE               z=+0.36 inside +/-2.0 | saw O=1.63692 H=1.63919 L=1.63635 C=1.63789
-  2026-12-30 16:00 EURAUD  REV_SMART            NO_TRADE               z=+0.01 inside +/-1.5 | saw O=1.6369 H=1.63947 L=1.63587 C=1.63692
-  2026-12-30 20:00 EURAUD  REV_SMART            NO_TRADE               z=+0.36 inside +/-1.5 | saw O=1.63692 H=1.63919 L=1.63635 C=1.63789
-  2026-12-30 16:00 EURAUD  REV_NOROLL           NO_TRADE               z=+0.01 inside +/-1.5 | saw O=1.6369 H=1.63947 L=1.63587 C=1.63692
-  2026-12-30 20:00 EURAUD  REV_NOROLL           NO_TRADE               z=+0.36 inside +/-1.5 | saw O=1.63692 H=1.63919 L=1.63635 C=1.63789
-[DATA] EURCAD  1h rows=4275 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.52873
-  2026-12-30 16:00 EURCAD  REVERSAL             NO_TRADE               z=-1.35 inside +/-1.5 | saw O=1.53066 H=1.53111 L=1.52816 C=1.5284
-  2026-12-30 20:00 EURCAD  REVERSAL             NO_TRADE               z=-0.52 inside +/-1.5 | saw O=1.52832 H=1.53029 L=1.52786 C=1.52873
-  2026-12-30 16:00 EURCAD  TREND                HOLD                   SHORT bar 15/30 | unrealised +52.3 pips gross | saw O=1.53066 H=1.53111 L=1.52816 C=1.5284
-  2026-12-30 20:00 EURCAD  TREND                HOLD                   SHORT bar 16/30 | unrealised +49.0 pips gross | saw O=1.52832 H=1.53029 L=1.52786 C=1.52873
-  2026-12-30 16:00 EURCAD  REV_Z2               NO_TRADE               z=-1.35 inside +/-2.0 | saw O=1.53066 H=1.53111 L=1.52816 C=1.5284
-  2026-12-30 20:00 EURCAD  REV_Z2               NO_TRADE               z=-0.52 inside +/-2.0 | saw O=1.52832 H=1.53029 L=1.52786 C=1.52873
-  2026-12-30 16:00 EURCAD  REV_SMART            NO_TRADE               z=-1.35 inside +/-1.5 | saw O=1.53066 H=1.53111 L=1.52816 C=1.5284
-  2026-12-30 20:00 EURCAD  REV_SMART            NO_TRADE               z=-0.52 inside +/-1.5 | saw O=1.52832 H=1.53029 L=1.52786 C=1.52873
-  2026-12-30 16:00 EURCAD  REV_NOROLL           NO_TRADE               z=-1.35 inside +/-1.5 | saw O=1.53066 H=1.53111 L=1.52816 C=1.5284
-  2026-12-30 20:00 EURCAD  REV_NOROLL           NO_TRADE               z=-0.52 inside +/-1.5 | saw O=1.52832 H=1.53029 L=1.52786 C=1.52873
-[DATA] EURNZD  1h rows=4275 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.98172
-  2026-12-30 16:00 EURNZD  REVERSAL             NO_TRADE               z=-0.90 inside +/-1.5 | saw O=1.98109 H=1.98192 L=1.97806 C=1.97885
-  2026-12-30 20:00 EURNZD  REVERSAL             NO_TRADE               z=+0.02 inside +/-1.5 | saw O=1.97905 H=1.98319 L=1.97864 C=1.98172
-  2026-12-30 16:00 EURNZD  TREND                HOLD                   SHORT bar 15/30 | unrealised +98.4 pips gross | saw O=1.98109 H=1.98192 L=1.97806 C=1.97885
-  2026-12-30 20:00 EURNZD  TREND                HOLD                   SHORT bar 16/30 | unrealised +69.7 pips gross | saw O=1.97905 H=1.98319 L=1.97864 C=1.98172
-  2026-12-30 16:00 EURNZD  REV_Z2               NO_TRADE               z=-0.90 inside +/-2.0 | saw O=1.98109 H=1.98192 L=1.97806 C=1.97885
-  2026-12-30 20:00 EURNZD  REV_Z2               NO_TRADE               z=+0.02 inside +/-2.0 | saw O=1.97905 H=1.98319 L=1.97864 C=1.98172
-  2026-12-30 16:00 EURNZD  REV_SMART            NO_TRADE               z=-0.90 inside +/-1.5 | saw O=1.98109 H=1.98192 L=1.97806 C=1.97885
-  2026-12-30 20:00 EURNZD  REV_SMART            NO_TRADE               z=+0.02 inside +/-1.5 | saw O=1.97905 H=1.98319 L=1.97864 C=1.98172
-  2026-12-30 16:00 EURNZD  REV_NOROLL           NO_TRADE               z=-0.90 inside +/-1.5 | saw O=1.98109 H=1.98192 L=1.97806 C=1.97885
-  2026-12-30 20:00 EURNZD  REV_NOROLL           NO_TRADE               z=+0.02 inside +/-1.5 | saw O=1.97905 H=1.98319 L=1.97864 C=1.98172
-[DATA] GBPCHF  1h rows=4274 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.10338
-  2026-12-30 16:00 GBPCHF  REVERSAL             NO_TRADE               z=-1.03 inside +/-1.5 | saw O=1.10364 H=1.10442 L=1.10232 C=1.10307
-  2026-12-30 20:00 GBPCHF  REVERSAL             NO_TRADE               z=-0.67 inside +/-1.5 | saw O=1.1031 H=1.10411 L=1.10241 C=1.10338
-  2026-12-30 16:00 GBPCHF  TREND                HOLD                   SHORT bar 15/30 | unrealised -0.6 pips gross | saw O=1.10364 H=1.10442 L=1.10232 C=1.10307
-  2026-12-30 20:00 GBPCHF  TREND                HOLD                   SHORT bar 16/30 | unrealised -3.7 pips gross | saw O=1.1031 H=1.10411 L=1.10241 C=1.10338
-  2026-12-30 16:00 GBPCHF  REV_Z2               NO_TRADE               z=-1.03 inside +/-2.0 | saw O=1.10364 H=1.10442 L=1.10232 C=1.10307
-  2026-12-30 20:00 GBPCHF  REV_Z2               NO_TRADE               z=-0.67 inside +/-2.0 | saw O=1.1031 H=1.10411 L=1.10241 C=1.10338
-  2026-12-30 16:00 GBPCHF  REV_SMART            NO_TRADE               z=-1.03 inside +/-1.5 | saw O=1.10364 H=1.10442 L=1.10232 C=1.10307
-  2026-12-30 20:00 GBPCHF  REV_SMART            NO_TRADE               z=-0.67 inside +/-1.5 | saw O=1.1031 H=1.10411 L=1.10241 C=1.10338
-  2026-12-30 16:00 GBPCHF  REV_NOROLL           NO_TRADE               z=-1.03 inside +/-1.5 | saw O=1.10364 H=1.10442 L=1.10232 C=1.10307
-  2026-12-30 20:00 GBPCHF  REV_NOROLL           NO_TRADE               z=-0.67 inside +/-1.5 | saw O=1.1031 H=1.10411 L=1.10241 C=1.10338
-[DATA] GBPAUD  1h rows=4277 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.96288
-  2026-12-30 16:00 GBPAUD  REVERSAL             NO_TRADE               z=+0.15 inside +/-1.5 | saw O=1.961 H=1.96436 L=1.96067 C=1.96267
-  2026-12-30 20:00 GBPAUD  REVERSAL             NO_TRADE               z=+0.47 inside +/-1.5 | saw O=1.96276 H=1.96425 L=1.96222 C=1.96288
-  2026-12-30 16:00 GBPAUD  TREND                HOLD                   SHORT bar 15/30 | unrealised +28.1 pips gross | saw O=1.961 H=1.96436 L=1.96067 C=1.96267
-  2026-12-30 20:00 GBPAUD  TREND                HOLD                   SHORT bar 16/30 | unrealised +26.0 pips gross | saw O=1.96276 H=1.96425 L=1.96222 C=1.96288
-  2026-12-30 16:00 GBPAUD  REV_Z2               NO_TRADE               z=+0.15 inside +/-2.0 | saw O=1.961 H=1.96436 L=1.96067 C=1.96267
-  2026-12-30 20:00 GBPAUD  REV_Z2               NO_TRADE               z=+0.47 inside +/-2.0 | saw O=1.96276 H=1.96425 L=1.96222 C=1.96288
-  2026-12-30 16:00 GBPAUD  REV_SMART            NO_TRADE               z=+0.15 inside +/-1.5 | saw O=1.961 H=1.96436 L=1.96067 C=1.96267
-  2026-12-30 20:00 GBPAUD  REV_SMART            NO_TRADE               z=+0.47 inside +/-1.5 | saw O=1.96276 H=1.96425 L=1.96222 C=1.96288
-  2026-12-30 16:00 GBPAUD  REV_NOROLL           NO_TRADE               z=+0.15 inside +/-1.5 | saw O=1.961 H=1.96436 L=1.96067 C=1.96267
-  2026-12-30 20:00 GBPAUD  REV_NOROLL           NO_TRADE               z=+0.47 inside +/-1.5 | saw O=1.96276 H=1.96425 L=1.96222 C=1.96288
-[DATA] GBPCAD  1h rows=4277 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.83204
-  2026-12-30 16:00 GBPCAD  REVERSAL             NO_TRADE               z=-1.30 inside +/-1.5 | saw O=1.83369 H=1.83547 L=1.83118 C=1.83252
-  2026-12-30 20:00 GBPCAD  REVERSAL             NO_TRADE               z=-0.47 inside +/-1.5 | saw O=1.8327 H=1.83416 L=1.8317 C=1.83204
-  2026-12-30 16:00 GBPCAD  TREND                HOLD                   SHORT bar 15/30 | unrealised -0.4 pips gross | saw O=1.83369 H=1.83547 L=1.83118 C=1.83252
-  2026-12-30 20:00 GBPCAD  TREND                HOLD                   SHORT bar 16/30 | unrealised +4.4 pips gross | saw O=1.8327 H=1.83416 L=1.8317 C=1.83204
-  2026-12-30 16:00 GBPCAD  REV_Z2               NO_TRADE               z=-1.30 inside +/-2.0 | saw O=1.83369 H=1.83547 L=1.83118 C=1.83252
-  2026-12-30 20:00 GBPCAD  REV_Z2               NO_TRADE               z=-0.47 inside +/-2.0 | saw O=1.8327 H=1.83416 L=1.8317 C=1.83204
-  2026-12-30 16:00 GBPCAD  REV_SMART            NO_TRADE               z=-1.30 inside +/-1.5 | saw O=1.83369 H=1.83547 L=1.83118 C=1.83252
-  2026-12-30 20:00 GBPCAD  REV_SMART            NO_TRADE               z=-0.47 inside +/-1.5 | saw O=1.8327 H=1.83416 L=1.8317 C=1.83204
-  2026-12-30 16:00 GBPCAD  REV_NOROLL           NO_TRADE               z=-1.30 inside +/-1.5 | saw O=1.83369 H=1.83547 L=1.83118 C=1.83252
-  2026-12-30 20:00 GBPCAD  REV_NOROLL           NO_TRADE               z=-0.47 inside +/-1.5 | saw O=1.8327 H=1.83416 L=1.8317 C=1.83204
-[DATA] GBPNZD  1h rows=4270 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=2.375
-  2026-12-30 16:00 GBPNZD  REVERSAL             NO_TRADE               z=-0.80 inside +/-1.5 | saw O=2.37339 H=2.37507 L=2.37103 C=2.37276
-  2026-12-30 20:00 GBPNZD  REVERSAL             NO_TRADE               z=+0.15 inside +/-1.5 | saw O=2.3729 H=2.37603 L=2.37219 C=2.375
-  2026-12-30 16:00 GBPNZD  TREND                HOLD                   SHORT bar 15/30 | unrealised +34.8 pips gross | saw O=2.37339 H=2.37507 L=2.37103 C=2.37276
-  2026-12-30 20:00 GBPNZD  TREND                HOLD                   SHORT bar 16/30 | unrealised +12.4 pips gross | saw O=2.3729 H=2.37603 L=2.37219 C=2.375
-  2026-12-30 16:00 GBPNZD  REV_Z2               NO_TRADE               z=-0.80 inside +/-2.0 | saw O=2.37339 H=2.37507 L=2.37103 C=2.37276
-  2026-12-30 20:00 GBPNZD  REV_Z2               NO_TRADE               z=+0.15 inside +/-2.0 | saw O=2.3729 H=2.37603 L=2.37219 C=2.375
-  2026-12-30 16:00 GBPNZD  REV_SMART            NO_TRADE               z=-0.80 inside +/-1.5 | saw O=2.37339 H=2.37507 L=2.37103 C=2.37276
-  2026-12-30 20:00 GBPNZD  REV_SMART            NO_TRADE               z=+0.15 inside +/-1.5 | saw O=2.3729 H=2.37603 L=2.37219 C=2.375
-  2026-12-30 16:00 GBPNZD  REV_NOROLL           NO_TRADE               z=-0.80 inside +/-1.5 | saw O=2.37339 H=2.37507 L=2.37103 C=2.37276
-  2026-12-30 20:00 GBPNZD  REV_NOROLL           NO_TRADE               z=+0.15 inside +/-1.5 | saw O=2.3729 H=2.37603 L=2.37219 C=2.375
-[DATA] AUDNZD  1h rows=4272 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=1.20981
-  2026-12-30 16:00 AUDNZD  REVERSAL             NO_TRADE               z=-0.87 inside +/-1.5 | saw O=1.21019 H=1.21038 L=1.20771 C=1.20891
-  2026-12-30 20:00 AUDNZD  REVERSAL             NO_TRADE               z=-0.37 inside +/-1.5 | saw O=1.20891 H=1.20991 L=1.20824 C=1.20981
-  2026-12-30 16:00 AUDNZD  TREND                HOLD                   SHORT bar 15/30 | unrealised +1.1 pips gross | saw O=1.21019 H=1.21038 L=1.20771 C=1.20891
-  2026-12-30 20:00 AUDNZD  TREND                HOLD                   SHORT bar 16/30 | unrealised -7.9 pips gross | saw O=1.20891 H=1.20991 L=1.20824 C=1.20981
-  2026-12-30 16:00 AUDNZD  REV_Z2               NO_TRADE               z=-0.87 inside +/-2.0 | saw O=1.21019 H=1.21038 L=1.20771 C=1.20891
-  2026-12-30 20:00 AUDNZD  REV_Z2               NO_TRADE               z=-0.37 inside +/-2.0 | saw O=1.20891 H=1.20991 L=1.20824 C=1.20981
-  2026-12-30 16:00 AUDNZD  REV_SMART            NO_TRADE               z=-0.87 inside +/-1.5 | saw O=1.21019 H=1.21038 L=1.20771 C=1.20891
-  2026-12-30 20:00 AUDNZD  REV_SMART            NO_TRADE               z=-0.37 inside +/-1.5 | saw O=1.20891 H=1.20991 L=1.20824 C=1.20981
-  2026-12-30 16:00 AUDNZD  REV_NOROLL           NO_TRADE               z=-0.87 inside +/-1.5 | saw O=1.21019 H=1.21038 L=1.20771 C=1.20891
-  2026-12-30 20:00 AUDNZD  REV_NOROLL           NO_TRADE               z=-0.37 inside +/-1.5 | saw O=1.20891 H=1.20991 L=1.20824 C=1.20981
-[DATA] AUDCAD  1h rows=4278 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.93333
-  2026-12-30 16:00 AUDCAD  REVERSAL             NO_TRADE               z=-1.15 inside +/-1.5 | saw O=0.93502 H=0.93562 L=0.9324 C=0.93362
-  2026-12-30 20:00 AUDCAD  REVERSAL             NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.93362 H=0.9342 L=0.93242 C=0.93333
-  2026-12-30 16:00 AUDCAD  TREND                HOLD                   SHORT bar 15/30 | unrealised -13.4 pips gross | saw O=0.93502 H=0.93562 L=0.9324 C=0.93362
-  2026-12-30 20:00 AUDCAD  TREND                HOLD                   SHORT bar 16/30 | unrealised -10.5 pips gross | saw O=0.93362 H=0.9342 L=0.93242 C=0.93333
-  2026-12-30 16:00 AUDCAD  REV_Z2               NO_TRADE               z=-1.15 inside +/-2.0 | saw O=0.93502 H=0.93562 L=0.9324 C=0.93362
-  2026-12-30 20:00 AUDCAD  REV_Z2               NO_TRADE               z=-0.80 inside +/-2.0 | saw O=0.93362 H=0.9342 L=0.93242 C=0.93333
-  2026-12-30 16:00 AUDCAD  REV_SMART            NO_TRADE               z=-1.15 inside +/-1.5 | saw O=0.93502 H=0.93562 L=0.9324 C=0.93362
-  2026-12-30 20:00 AUDCAD  REV_SMART            NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.93362 H=0.9342 L=0.93242 C=0.93333
-  2026-12-30 16:00 AUDCAD  REV_NOROLL           NO_TRADE               z=-1.15 inside +/-1.5 | saw O=0.93502 H=0.93562 L=0.9324 C=0.93362
-  2026-12-30 20:00 AUDCAD  REV_NOROLL           NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.93362 H=0.9342 L=0.93242 C=0.93333
-[DATA] AUDCHF  1h rows=4273 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.5621
-  2026-12-30 16:00 AUDCHF  REVERSAL             NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.56274 H=0.563 L=0.56074 C=0.56198
-  2026-12-30 20:00 AUDCHF  REVERSAL             NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.56197 H=0.5624 L=0.56089 C=0.5621
-  2026-12-30 16:00 AUDCHF  TREND                HOLD                   SHORT bar 15/30 | unrealised -8.7 pips gross | saw O=0.56274 H=0.563 L=0.56074 C=0.56198
-  2026-12-30 20:00 AUDCHF  TREND                HOLD                   SHORT bar 16/30 | unrealised -9.9 pips gross | saw O=0.56197 H=0.5624 L=0.56089 C=0.5621
-  2026-12-30 16:00 AUDCHF  REV_Z2               NO_TRADE               z=-0.80 inside +/-2.0 | saw O=0.56274 H=0.563 L=0.56074 C=0.56198
-  2026-12-30 20:00 AUDCHF  REV_Z2               NO_TRADE               z=-0.80 inside +/-2.0 | saw O=0.56197 H=0.5624 L=0.56089 C=0.5621
-  2026-12-30 16:00 AUDCHF  REV_SMART            NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.56274 H=0.563 L=0.56074 C=0.56198
-  2026-12-30 20:00 AUDCHF  REV_SMART            NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.56197 H=0.5624 L=0.56089 C=0.5621
-  2026-12-30 16:00 AUDCHF  REV_NOROLL           NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.56274 H=0.563 L=0.56074 C=0.56198
-  2026-12-30 20:00 AUDCHF  REV_NOROLL           NO_TRADE               z=-0.80 inside +/-1.5 | saw O=0.56197 H=0.5624 L=0.56089 C=0.5621
-[DATA] NZDCAD  1h rows=4272 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.7712
-  2026-12-30 16:00 NZDCAD  REVERSAL             NO_TRADE               z=-0.39 inside +/-1.5 | saw O=0.77245 H=0.77329 L=0.7717 C=0.7722
-  2026-12-30 20:00 NZDCAD  REVERSAL             NO_TRADE               z=-0.46 inside +/-1.5 | saw O=0.77215 H=0.77233 L=0.77103 C=0.7712
-  2026-12-30 16:00 NZDCAD  TREND                HOLD                   LONG bar 15/30 | unrealised +12.1 pips gross | saw O=0.77245 H=0.77329 L=0.7717 C=0.7722
-  2026-12-30 20:00 NZDCAD  TREND                HOLD                   LONG bar 16/30 | unrealised +2.1 pips gross | saw O=0.77215 H=0.77233 L=0.77103 C=0.7712
-  2026-12-30 16:00 NZDCAD  REV_Z2               NO_TRADE               z=-0.39 inside +/-2.0 | saw O=0.77245 H=0.77329 L=0.7717 C=0.7722
-  2026-12-30 20:00 NZDCAD  REV_Z2               NO_TRADE               z=-0.46 inside +/-2.0 | saw O=0.77215 H=0.77233 L=0.77103 C=0.7712
-  2026-12-30 16:00 NZDCAD  REV_SMART            NO_TRADE               z=-0.39 inside +/-1.5 | saw O=0.77245 H=0.77329 L=0.7717 C=0.7722
-  2026-12-30 20:00 NZDCAD  REV_SMART            NO_TRADE               z=-0.46 inside +/-1.5 | saw O=0.77215 H=0.77233 L=0.77103 C=0.7712
-  2026-12-30 16:00 NZDCAD  REV_NOROLL           NO_TRADE               z=-0.39 inside +/-1.5 | saw O=0.77245 H=0.77329 L=0.7717 C=0.7722
-  2026-12-30 20:00 NZDCAD  REV_NOROLL           NO_TRADE               z=-0.46 inside +/-1.5 | saw O=0.77215 H=0.77233 L=0.77103 C=0.7712
-[DATA] NZDCHF  1h rows=4275 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.46445
-  2026-12-30 16:00 NZDCHF  REVERSAL             NO_TRADE               z=-0.38 inside +/-1.5 | saw O=0.46483 H=0.46522 L=0.46435 C=0.46469
-  2026-12-30 20:00 NZDCHF  REVERSAL             NO_TRADE               z=-0.53 inside +/-1.5 | saw O=0.46467 H=0.465 L=0.46398 C=0.46445
-  2026-12-30 16:00 NZDCHF  TREND                HOLD                   LONG bar 15/30 | unrealised +6.0 pips gross | saw O=0.46483 H=0.46522 L=0.46435 C=0.46469
-  2026-12-30 20:00 NZDCHF  TREND                HOLD                   LONG bar 16/30 | unrealised +3.6 pips gross | saw O=0.46467 H=0.465 L=0.46398 C=0.46445
-  2026-12-30 16:00 NZDCHF  REV_Z2               NO_TRADE               z=-0.38 inside +/-2.0 | saw O=0.46483 H=0.46522 L=0.46435 C=0.46469
-  2026-12-30 20:00 NZDCHF  REV_Z2               NO_TRADE               z=-0.53 inside +/-2.0 | saw O=0.46467 H=0.465 L=0.46398 C=0.46445
-  2026-12-30 16:00 NZDCHF  REV_SMART            NO_TRADE               z=-0.38 inside +/-1.5 | saw O=0.46483 H=0.46522 L=0.46435 C=0.46469
-  2026-12-30 20:00 NZDCHF  REV_SMART            NO_TRADE               z=-0.53 inside +/-1.5 | saw O=0.46467 H=0.465 L=0.46398 C=0.46445
-  2026-12-30 16:00 NZDCHF  REV_NOROLL           NO_TRADE               z=-0.38 inside +/-1.5 | saw O=0.46483 H=0.46522 L=0.46435 C=0.46469
-  2026-12-30 20:00 NZDCHF  REV_NOROLL           NO_TRADE               z=-0.53 inside +/-1.5 | saw O=0.46467 H=0.465 L=0.46398 C=0.46445
-[DATA] CADCHF  1h rows=4281 last 1h=2026-12-30 21:00 | completed 4h bars=1104 last 4h close=2026-12-30 20:00 C=0.60221
-  2026-12-30 16:00 CADCHF  REVERSAL             NO_TRADE               z=+0.06 inside +/-1.5 | saw O=0.60176 H=0.60221 L=0.60044 C=0.60186
-  2026-12-30 20:00 CADCHF  REVERSAL             NO_TRADE               z=-0.27 inside +/-1.5 | saw O=0.60187 H=0.60222 L=0.60068 C=0.60221
-  2026-12-30 16:00 CADCHF  TREND                HOLD                   LONG bar 15/30 | unrealised +0.1 pips gross | saw O=0.60176 H=0.60221 L=0.60044 C=0.60186
-  2026-12-30 20:00 CADCHF  TREND                HOLD                   LONG bar 16/30 | unrealised +3.6 pips gross | saw O=0.60187 H=0.60222 L=0.60068 C=0.60221
-  2026-12-30 16:00 CADCHF  REV_Z2               NO_TRADE               z=+0.06 inside +/-2.0 | saw O=0.60176 H=0.60221 L=0.60044 C=0.60186
-  2026-12-30 20:00 CADCHF  REV_Z2               NO_TRADE               z=-0.27 inside +/-2.0 | saw O=0.60187 H=0.60222 L=0.60068 C=0.60221
-  2026-12-30 16:00 CADCHF  REV_SMART            NO_TRADE               z=+0.06 inside +/-1.5 | saw O=0.60176 H=0.60221 L=0.60044 C=0.60186
-  2026-12-30 20:00 CADCHF  REV_SMART            NO_TRADE               z=-0.27 inside +/-1.5 | saw O=0.60187 H=0.60222 L=0.60068 C=0.60221
-  2026-12-30 16:00 CADCHF  REV_NOROLL           NO_TRADE               z=+0.06 inside +/-1.5 | saw O=0.60176 H=0.60221 L=0.60044 C=0.60186
-  2026-12-30 20:00 CADCHF  REV_NOROLL           NO_TRADE               z=-0.27 inside +/-1.5 | saw O=0.60187 H=0.60222 L=0.60068 C=0.60221
-  2026-12-30 00:00 EURUSD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.0636 low 1.06236 (range 12.4 pips), 07:00 bar close 1.06259 -> inside range
-  2026-12-30 00:00 GBPUSD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.27364 low 1.27223 (range 14.1 pips), 07:00 bar close 1.27223 -> inside range
-  2026-12-30 00:00 AUDUSD  ASIA_BREAKOUT_30_45  PAPER_TRADE_CLOSED     asia high 0.65079 low 0.64914 (range 16.5 pips), 07:00 bar close 0.64868 -> SELL at 07:15 open 0.6488, SL 0.6518, TP 0.6443 | exit TIME at 0.64817 after 32 bars | gross +6.3 | cost 1.1 | NET +5.2 pips
-  2026-12-30 00:00 NZDUSD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.53789 low 0.53608 (range 18.2 pips), 07:00 bar close 0.53651 -> inside range
-  2026-12-30 00:00 USDJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 162.795 low 162.037 (range 75.8 pips), 07:00 bar close 162.391 -> inside range
-  2026-12-30 00:00 USDCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.86813 low 0.86657 (range 15.6 pips), 07:00 bar close 0.86758 -> inside range
-  2026-12-30 00:00 USDCAD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.44242 low 1.4403 (range 21.2 pips), 07:00 bar close 1.44201 -> inside range
-  2026-12-30 00:00 EURGBP  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.83505 low 0.8345 (range 5.5 pips), 07:00 bar close 0.83499 -> inside range
-  2026-12-30 00:00 EURJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 173.02 low 172.243 (range 77.7 pips), 07:00 bar close 172.518 -> inside range
-  2026-12-30 00:00 GBPJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 207.248 low 206.357 (range 89.1 pips), 07:00 bar close 206.586 -> inside range
-  2026-12-30 00:00 AUDJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 105.875 low 105.247 (range 62.8 pips), 07:00 bar close 105.296 -> inside range
-  2026-12-30 00:00 EURCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.9225 low 0.92058 (range 19.2 pips), 07:00 bar close 0.92162 -> inside range
-  2026-12-30 00:00 CADJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 112.973 low 112.442 (range 53.1 pips), 07:00 bar close 112.636 -> inside range
-  2026-12-30 00:00 CHFJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 187.807 low 186.946 (range 86.1 pips), 07:00 bar close 187.181 -> inside range
-  2026-12-30 00:00 NZDJPY  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 87.509 low 87.038 (range 47.1 pips), 07:00 bar close 87.102 -> inside range
-  2026-12-30 00:00 EURAUD  ASIA_BREAKOUT_30_45  PAPER_TRADE_CLOSED     asia high 1.63763 low 1.63304 (range 45.9 pips), 07:00 bar close 1.63812 -> BUY at 07:15 open 1.63811, SL 1.63511, TP 1.64261 | exit TIME at 1.63785 after 32 bars | gross -2.6 | cost 2.2 | NET -4.8 pips
-  2026-12-30 00:00 EURCAD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.53225 low 1.53068 (range 15.7 pips), 07:00 bar close 1.53149 -> inside range
-  2026-12-30 00:00 EURNZD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.9826 low 1.97596 (range 66.4 pips), 07:00 bar close 1.98036 -> inside range
-  2026-12-30 00:00 GBPCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.10509 low 1.10291 (range 21.8 pips), 07:00 bar close 1.10362 -> inside range
-  2026-12-30 00:00 GBPAUD  ASIA_BREAKOUT_30_45  PAPER_TRADE_CLOSED     asia high 1.96142 low 1.95606 (range 53.6 pips), 07:00 bar close 1.96167 -> BUY at 07:15 open 1.96164, SL 1.95864, TP 1.96614 | exit TIME at 1.9625 after 32 bars | gross +8.6 | cost 2.8 | NET +5.8 pips
-  2026-12-30 00:00 GBPCAD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.83561 low 1.8332 (range 24.1 pips), 07:00 bar close 1.83402 -> inside range
-  2026-12-30 00:00 GBPNZD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 2.37484 low 2.36712 (range 77.2 pips), 07:00 bar close 2.37122 -> inside range
-  2026-12-30 00:00 AUDNZD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 1.21135 low 1.20796 (range 33.9 pips), 07:00 bar close 1.20873 -> inside range
-  2026-12-30 00:00 AUDCAD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.93746 low 0.93477 (range 26.9 pips), 07:00 bar close 0.93481 -> inside range
-  2026-12-30 00:00 AUDCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.5644 low 0.56201 (range 23.9 pips), 07:00 bar close 0.56256 -> inside range
-  2026-12-30 00:00 NZDCAD  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.77486 low 0.77214 (range 27.2 pips), 07:00 bar close 0.77319 -> inside range
-  2026-12-30 00:00 NZDCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.46613 low 0.46491 (range 12.2 pips), 07:00 bar close 0.46524 -> inside range
-  2026-12-30 00:00 CADCHF  ASIA_BREAKOUT_30_45  NO_TRADE               NO_SIGNAL: asia high 0.6024 low 0.6004 (range 20.0 pips), 07:00 bar close 0.60172 -> inside range
-[RESULT] paper trades closed this run: 6
+[DATA] EURUSD  1h rows=4239 last 1h=2026-12-31 02:00 | completed 4h bars=1096 last 4h close=2026-12-31 00:00 C=1.06
+  2026-12-31 00:00 EURUSD  REVERSAL             PAPER_TRADE_CLOSED     TIME at 1.06 after 3 bars | gross -9.0 | cost 0.8 | NET -9.8 pips | saw O=1.06011 H=1.0609 L=1.05955 C=1.06
+  2026-12-31 00:00 EURUSD  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 EURUSD  TREND                HOLD                   SHORT bar 17/30 | unrealised +81.5 pips gross | saw O=1.06011 H=1.0609 L=1.05955 C=1.06
+  2026-12-31 00:00 EURUSD  REV_Z2               NO_TRADE               z=-0.79 inside +/-2.0 | saw O=1.06011 H=1.0609 L=1.05955 C=1.06
+  2026-12-31 00:00 EURUSD  REV_SMART            PAPER_TRADE_CLOSED     TIME at 1.06 after 3 bars | gross -9.0 | cost 0.8 | NET -9.8 pips | saw O=1.06011 H=1.0609 L=1.05955 C=1.06
+  2026-12-31 00:00 EURUSD  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 EURUSD  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 1.06 after 3 bars | gross -9.0 | cost 0.8 | NET -9.8 pips | saw O=1.06011 H=1.0609 L=1.05955 C=1.06
+  2026-12-31 00:00 EURUSD  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
+[DATA] GBPUSD  1h rows=4241 last 1h=2026-12-31 02:00 | completed 4h bars=1097 last 4h close=2026-12-31 00:00 C=1.27005
+  2026-12-31 00:00 GBPUSD  REVERSAL             PAPER_TRADE_CLOSED     TIME at 1.27005 after 3 bars | gross -5.5 | cost 1.1 | NET -6.6 pips | saw O=1.27007 H=1.27105 L=1.26978 C=1.27005
+  2026-12-31 00:00 GBPUSD  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 GBPUSD  TREND                HOLD                   SHORT bar 17/30 | unrealised +60.1 pips gross | saw O=1.27007 H=1.27105 L=1.26978 C=1.27005
+  2026-12-31 00:00 GBPUSD  REV_Z2               PAPER_TRADE_CLOSED     TIME at 1.27005 after 3 bars | gross -5.5 | cost 1.1 | NET -6.6 pips | saw O=1.27007 H=1.27105 L=1.26978 C=1.27005
+  2026-12-31 00:00 GBPUSD  REV_Z2               NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 GBPUSD  REV_SMART            PAPER_TRADE_CLOSED     TIME at 1.27005 after 3 bars | gross -5.5 | cost 1.1 | NET -6.6 pips | saw O=1.27007 H=1.27105 L=1.26978 C=1.27005
+  2026-12-31 00:00 GBPUSD  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 GBPUSD  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 1.27005 after 3 bars | gross -5.5 | cost 1.1 | NET -6.6 pips | saw O=1.27007 H=1.27105 L=1.26978 C=1.27005
+  2026-12-31 00:00 GBPUSD  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
+[DATA] AUDUSD  1h rows=4259 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.64729
+  2026-12-31 00:00 AUDUSD  REVERSAL             NO_TRADE               z=-0.81 inside +/-1.5 | saw O=0.64725 H=0.64813 L=0.64717 C=0.64729
+  2026-12-31 00:00 AUDUSD  TREND                HOLD                   SHORT bar 17/30 | unrealised +21.0 pips gross | saw O=0.64725 H=0.64813 L=0.64717 C=0.64729
+  2026-12-31 00:00 AUDUSD  REV_Z2               NO_TRADE               z=-0.81 inside +/-2.0 | saw O=0.64725 H=0.64813 L=0.64717 C=0.64729
+  2026-12-31 00:00 AUDUSD  REV_SMART            NO_TRADE               z=-0.81 inside +/-1.5 | saw O=0.64725 H=0.64813 L=0.64717 C=0.64729
+  2026-12-31 00:00 AUDUSD  REV_NOROLL           NO_TRADE               z=-0.81 inside +/-1.5 | saw O=0.64725 H=0.64813 L=0.64717 C=0.64729
+[DATA] NZDUSD  1h rows=4254 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.53479
+  2026-12-31 00:00 NZDUSD  REVERSAL             NO_TRADE               z=-0.63 inside +/-1.5 | saw O=0.53496 H=0.53499 L=0.53465 C=0.53479
+  2026-12-31 00:00 NZDUSD  TREND                HOLD                   SHORT bar 17/30 | unrealised +21.5 pips gross | saw O=0.53496 H=0.53499 L=0.53465 C=0.53479
+  2026-12-31 00:00 NZDUSD  REV_Z2               NO_TRADE               z=-0.63 inside +/-2.0 | saw O=0.53496 H=0.53499 L=0.53465 C=0.53479
+  2026-12-31 00:00 NZDUSD  REV_SMART            NO_TRADE               z=-0.63 inside +/-1.5 | saw O=0.53496 H=0.53499 L=0.53465 C=0.53479
+  2026-12-31 00:00 NZDUSD  REV_NOROLL           NO_TRADE               z=-0.63 inside +/-1.5 | saw O=0.53496 H=0.53499 L=0.53465 C=0.53479
+[DATA] USDJPY  1h rows=4217 last 1h=2026-12-31 02:00 | completed 4h bars=1096 last 4h close=2026-12-31 00:00 C=162.387
+  2026-12-31 00:00 USDJPY  REVERSAL             NO_TRADE               z=-0.76 inside +/-1.5 | saw O=162.396 H=162.463 L=162.211 C=162.387
+  2026-12-31 00:00 USDJPY  TREND                HOLD                   LONG bar 13/30 | unrealised -23.1 pips gross | saw O=162.396 H=162.463 L=162.211 C=162.387
+  2026-12-31 00:00 USDJPY  REV_Z2               NO_TRADE               z=-0.76 inside +/-2.0 | saw O=162.396 H=162.463 L=162.211 C=162.387
+  2026-12-31 00:00 USDJPY  REV_SMART            NO_TRADE               z=-0.76 inside +/-1.5 | saw O=162.396 H=162.463 L=162.211 C=162.387
+  2026-12-31 00:00 USDJPY  REV_NOROLL           NO_TRADE               z=-0.76 inside +/-1.5 | saw O=162.396 H=162.463 L=162.211 C=162.387
+[DATA] USDCHF  1h rows=4218 last 1h=2026-12-31 02:00 | completed 4h bars=1095 last 4h close=2026-12-31 00:00 C=0.86894
+  2026-12-31 00:00 USDCHF  REVERSAL             NO_TRADE               z=+0.28 inside +/-1.5 | saw O=0.86897 H=0.86905 L=0.86708 C=0.86894
+  2026-12-31 00:00 USDCHF  TREND                HOLD                   LONG bar 12/30 | unrealised +42.2 pips gross | saw O=0.86897 H=0.86905 L=0.86708 C=0.86894
+  2026-12-31 00:00 USDCHF  REV_Z2               NO_TRADE               z=+0.28 inside +/-2.0 | saw O=0.86897 H=0.86905 L=0.86708 C=0.86894
+  2026-12-31 00:00 USDCHF  REV_SMART            NO_TRADE               z=+0.28 inside +/-1.5 | saw O=0.86897 H=0.86905 L=0.86708 C=0.86894
+  2026-12-31 00:00 USDCHF  REV_NOROLL           NO_TRADE               z=+0.28 inside +/-1.5 | saw O=0.86897 H=0.86905 L=0.86708 C=0.86894
+[DATA] USDCAD  1h rows=4264 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.44238
+  2026-12-31 00:00 USDCAD  REVERSAL             NO_TRADE               z=+0.28 inside +/-1.5 | saw O=1.44313 H=1.44332 L=1.4412 C=1.44238
+  2026-12-31 00:00 USDCAD  TREND                HOLD                   LONG bar 17/30 | unrealised +65.1 pips gross | saw O=1.44313 H=1.44332 L=1.4412 C=1.44238
+  2026-12-31 00:00 USDCAD  REV_Z2               NO_TRADE               z=+0.28 inside +/-2.0 | saw O=1.44313 H=1.44332 L=1.4412 C=1.44238
+  2026-12-31 00:00 USDCAD  REV_SMART            NO_TRADE               z=+0.28 inside +/-1.5 | saw O=1.44313 H=1.44332 L=1.4412 C=1.44238
+  2026-12-31 00:00 USDCAD  REV_NOROLL           NO_TRADE               z=+0.28 inside +/-1.5 | saw O=1.44313 H=1.44332 L=1.4412 C=1.44238
+[DATA] EURGBP  1h rows=4243 last 1h=2026-12-31 02:00 | completed 4h bars=1096 last 4h close=2026-12-31 00:00 C=0.83433
+  2026-12-31 00:00 EURGBP  REVERSAL             NO_TRADE               z=-0.21 inside +/-1.5 | saw O=0.8344 H=0.83462 L=0.83338 C=0.83433
+  2026-12-31 00:00 EURGBP  TREND                HOLD                   LONG bar 13/30 | unrealised -10.0 pips gross | saw O=0.8344 H=0.83462 L=0.83338 C=0.83433
+  2026-12-31 00:00 EURGBP  REV_Z2               NO_TRADE               z=-0.21 inside +/-2.0 | saw O=0.8344 H=0.83462 L=0.83338 C=0.83433
+  2026-12-31 00:00 EURGBP  REV_SMART            NO_TRADE               z=-0.21 inside +/-1.5 | saw O=0.8344 H=0.83462 L=0.83338 C=0.83433
+  2026-12-31 00:00 EURGBP  REV_NOROLL           NO_TRADE               z=-0.21 inside +/-1.5 | saw O=0.8344 H=0.83462 L=0.83338 C=0.83433
+[DATA] EURJPY  1h rows=4252 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=172.095
+  2026-12-31 00:00 EURJPY  REVERSAL             PAPER_TRADE_CLOSED     TIME at 172.095 after 3 bars | gross -22.5 | cost 1.4 | NET -23.9 pips | saw O=172.083 H=172.176 L=171.829 C=172.095
+  2026-12-31 00:00 EURJPY  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 EURJPY  TREND                HOLD                   SHORT bar 17/30 | unrealised +119.5 pips gross | saw O=172.083 H=172.176 L=171.829 C=172.095
+  2026-12-31 00:00 EURJPY  REV_Z2               PAPER_TRADE_CLOSED     TIME at 172.095 after 3 bars | gross -22.5 | cost 1.4 | NET -23.9 pips | saw O=172.083 H=172.176 L=171.829 C=172.095
+  2026-12-31 00:00 EURJPY  REV_Z2               NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 EURJPY  REV_SMART            PAPER_TRADE_CLOSED     TIME at 172.095 after 3 bars | gross -22.5 | cost 1.4 | NET -23.9 pips | saw O=172.083 H=172.176 L=171.829 C=172.095
+  2026-12-31 00:00 EURJPY  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 EURJPY  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 172.095 after 3 bars | gross -22.5 | cost 1.4 | NET -23.9 pips | saw O=172.083 H=172.176 L=171.829 C=172.095
+  2026-12-31 00:00 EURJPY  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
+[DATA] GBPJPY  1h rows=4240 last 1h=2026-12-31 02:00 | completed 4h bars=1097 last 4h close=2026-12-31 00:00 C=206.225
+  2026-12-31 00:00 GBPJPY  REVERSAL             NO_TRADE               z=-1.33 inside +/-1.5 | saw O=206.219 H=206.43 L=205.883 C=206.225
+  2026-12-31 00:00 GBPJPY  TREND                HOLD                   SHORT bar 17/30 | unrealised +82.9 pips gross | saw O=206.219 H=206.43 L=205.883 C=206.225
+  2026-12-31 00:00 GBPJPY  REV_Z2               PAPER_TRADE_CLOSED     TIME at 206.225 after 3 bars | gross -20.7 | cost 2.2 | NET -22.9 pips | saw O=206.219 H=206.43 L=205.883 C=206.225
+  2026-12-31 00:00 GBPJPY  REV_Z2               NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 GBPJPY  REV_SMART            NO_TRADE               z=-1.33 inside +/-1.5 | saw O=206.219 H=206.43 L=205.883 C=206.225
+  2026-12-31 00:00 GBPJPY  REV_NOROLL           NO_TRADE               z=-1.33 inside +/-1.5 | saw O=206.219 H=206.43 L=205.883 C=206.225
+[DATA] AUDJPY  1h rows=4241 last 1h=2026-12-31 02:00 | completed 4h bars=1097 last 4h close=2026-12-31 00:00 C=105.082
+  2026-12-31 00:00 AUDJPY  REVERSAL             PAPER_TRADE_CLOSED     TIME at 105.082 after 3 bars | gross -17.7 | cost 1.6 | NET -19.3 pips | saw O=105.049 H=105.222 L=104.888 C=105.082
+  2026-12-31 00:00 AUDJPY  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 AUDJPY  TREND                HOLD                   SHORT bar 17/30 | unrealised +25.6 pips gross | saw O=105.049 H=105.222 L=104.888 C=105.082
+  2026-12-31 00:00 AUDJPY  REV_Z2               NO_TRADE               z=-1.34 inside +/-2.0 | saw O=105.049 H=105.222 L=104.888 C=105.082
+  2026-12-31 00:00 AUDJPY  REV_SMART            PAPER_TRADE_CLOSED     TIME at 105.082 after 3 bars | gross -17.7 | cost 1.6 | NET -19.3 pips | saw O=105.049 H=105.222 L=104.888 C=105.082
+  2026-12-31 00:00 AUDJPY  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 AUDJPY  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 105.082 after 3 bars | gross -17.7 | cost 1.6 | NET -19.3 pips | saw O=105.049 H=105.222 L=104.888 C=105.082
+  2026-12-31 00:00 AUDJPY  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
+[DATA] EURCHF  1h rows=4239 last 1h=2026-12-31 02:00 | completed 4h bars=1096 last 4h close=2026-12-31 00:00 C=0.92073
+  2026-12-31 00:00 EURCHF  REVERSAL             NO_TRADE               z=-0.59 inside +/-1.5 | saw O=0.92073 H=0.921 L=0.91947 C=0.92073
+  2026-12-31 00:00 EURCHF  TREND                HOLD                   SHORT bar 13/30 | unrealised +16.0 pips gross | saw O=0.92073 H=0.921 L=0.91947 C=0.92073
+  2026-12-31 00:00 EURCHF  REV_Z2               NO_TRADE               z=-0.59 inside +/-2.0 | saw O=0.92073 H=0.921 L=0.91947 C=0.92073
+  2026-12-31 00:00 EURCHF  REV_SMART            NO_TRADE               z=-0.59 inside +/-1.5 | saw O=0.92073 H=0.921 L=0.91947 C=0.92073
+  2026-12-31 00:00 EURCHF  REV_NOROLL           NO_TRADE               z=-0.59 inside +/-1.5 | saw O=0.92073 H=0.921 L=0.91947 C=0.92073
+[DATA] CADJPY  1h rows=4241 last 1h=2026-12-31 02:00 | completed 4h bars=1097 last 4h close=2026-12-31 00:00 C=112.588
+  2026-12-31 00:00 CADJPY  REVERSAL             PAPER_TRADE_CLOSED     TIME at 112.588 after 3 bars | gross +2.0 | cost 2.0 | NET -0.0 pips | saw O=112.553 H=112.63 L=112.365 C=112.588
+  2026-12-31 00:00 CADJPY  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 CADJPY  TREND                HOLD                   SHORT bar 17/30 | unrealised +39.2 pips gross | saw O=112.553 H=112.63 L=112.365 C=112.588
+  2026-12-31 00:00 CADJPY  REV_Z2               NO_TRADE               z=-0.94 inside +/-2.0 | saw O=112.553 H=112.63 L=112.365 C=112.588
+  2026-12-31 00:00 CADJPY  REV_SMART            PAPER_TRADE_CLOSED     TIME at 112.588 after 3 bars | gross +2.0 | cost 2.0 | NET -0.0 pips | saw O=112.553 H=112.63 L=112.365 C=112.588
+  2026-12-31 00:00 CADJPY  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 CADJPY  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 112.588 after 3 bars | gross +2.0 | cost 2.0 | NET -0.0 pips | saw O=112.553 H=112.63 L=112.365 C=112.588
+  2026-12-31 00:00 CADJPY  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
+[DATA] CHFJPY  1h rows=4240 last 1h=2026-12-31 02:00 | completed 4h bars=1097 last 4h close=2026-12-31 00:00 C=186.871
+  2026-12-31 00:00 CHFJPY  REVERSAL             PAPER_TRADE_CLOSED     TIME at 186.871 after 3 bars | gross -17.9 | cost 2.4 | NET -20.3 pips | saw O=186.893 H=187.138 L=186.588 C=186.871
+  2026-12-31 00:00 CHFJPY  REVERSAL             NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 CHFJPY  TREND                HOLD                   SHORT bar 17/30 | unrealised +82.5 pips gross | saw O=186.893 H=187.138 L=186.588 C=186.871
+  2026-12-31 00:00 CHFJPY  REV_Z2               NO_TRADE               z=-0.86 inside +/-2.0 | saw O=186.893 H=187.138 L=186.588 C=186.871
+  2026-12-31 00:00 CHFJPY  REV_SMART            PAPER_TRADE_CLOSED     TIME at 186.871 after 3 bars | gross -17.9 | cost 2.4 | NET -20.3 pips | saw O=186.893 H=187.138 L=186.588 C=186.871
+  2026-12-31 00:00 CHFJPY  REV_SMART            NO_TRADE               just exited this bar; may re-enter from next bar
+  2026-12-31 00:00 CHFJPY  REV_NOROLL           PAPER_TRADE_CLOSED     TIME at 186.871 after 3 bars | gross -17.9 | cost 2.4 | NET -20.3 pips | saw O=186.893 H=187.138 L=186.588 C=186.871
+  2026-12-31 00:00 CHFJPY  REV_NOROLL           NO_TRADE               just exited this bar; may re-enter from next bar
+[DATA] NZDJPY  1h rows=4241 last 1h=2026-12-31 02:00 | completed 4h bars=1097 last 4h close=2026-12-31 00:00 C=86.802
+  2026-12-31 00:00 NZDJPY  REVERSAL             NO_TRADE               z=-1.06 inside +/-1.5 | saw O=86.812 H=86.955 L=86.641 C=86.802
+  2026-12-31 00:00 NZDJPY  TREND                HOLD                   LONG bar 17/30 | unrealised -31.6 pips gross | saw O=86.812 H=86.955 L=86.641 C=86.802
+  2026-12-31 00:00 NZDJPY  REV_Z2               NO_TRADE               z=-1.06 inside +/-2.0 | saw O=86.812 H=86.955 L=86.641 C=86.802
+  2026-12-31 00:00 NZDJPY  REV_SMART            NO_TRADE               z=-1.06 inside +/-1.5 | saw O=86.812 H=86.955 L=86.641 C=86.802
+  2026-12-31 00:00 NZDJPY  REV_NOROLL           NO_TRADE               z=-1.06 inside +/-1.5 | saw O=86.812 H=86.955 L=86.641 C=86.802
+[DATA] EURAUD  1h rows=4254 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.6375
+  2026-12-31 00:00 EURAUD  REVERSAL             NO_TRADE               z=+0.23 inside +/-1.5 | saw O=1.63789 H=1.63868 L=1.63469 C=1.6375
+  2026-12-31 00:00 EURAUD  TREND                HOLD                   LONG bar 17/30 | unrealised -74.0 pips gross | saw O=1.63789 H=1.63868 L=1.63469 C=1.6375
+  2026-12-31 00:00 EURAUD  REV_Z2               NO_TRADE               z=+0.23 inside +/-2.0 | saw O=1.63789 H=1.63868 L=1.63469 C=1.6375
+  2026-12-31 00:00 EURAUD  REV_SMART            NO_TRADE               z=+0.23 inside +/-1.5 | saw O=1.63789 H=1.63868 L=1.63469 C=1.6375
+  2026-12-31 00:00 EURAUD  REV_NOROLL           NO_TRADE               z=+0.23 inside +/-1.5 | saw O=1.63789 H=1.63868 L=1.63469 C=1.6375
+[DATA] EURCAD  1h rows=4256 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.52841
+  2026-12-31 00:00 EURCAD  REVERSAL             NO_TRADE               z=-0.65 inside +/-1.5 | saw O=1.52873 H=1.52924 L=1.5273 C=1.52841
+  2026-12-31 00:00 EURCAD  TREND                HOLD                   SHORT bar 17/30 | unrealised +52.2 pips gross | saw O=1.52873 H=1.52924 L=1.5273 C=1.52841
+  2026-12-31 00:00 EURCAD  REV_Z2               NO_TRADE               z=-0.65 inside +/-2.0 | saw O=1.52873 H=1.52924 L=1.5273 C=1.52841
+  2026-12-31 00:00 EURCAD  REV_SMART            NO_TRADE               z=-0.65 inside +/-1.5 | saw O=1.52873 H=1.52924 L=1.5273 C=1.52841
+  2026-12-31 00:00 EURCAD  REV_NOROLL           NO_TRADE               z=-0.65 inside +/-1.5 | saw O=1.52873 H=1.52924 L=1.5273 C=1.52841
+[DATA] EURNZD  1h rows=4256 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.98175
+  2026-12-31 00:00 EURNZD  REVERSAL             NO_TRADE               z=-0.02 inside +/-1.5 | saw O=1.98187 H=1.98288 L=1.9788 C=1.98175
+  2026-12-31 00:00 EURNZD  TREND                HOLD                   SHORT bar 17/30 | unrealised +69.4 pips gross | saw O=1.98187 H=1.98288 L=1.9788 C=1.98175
+  2026-12-31 00:00 EURNZD  REV_Z2               NO_TRADE               z=-0.02 inside +/-2.0 | saw O=1.98187 H=1.98288 L=1.9788 C=1.98175
+  2026-12-31 00:00 EURNZD  REV_SMART            NO_TRADE               z=-0.02 inside +/-1.5 | saw O=1.98187 H=1.98288 L=1.9788 C=1.98175
+  2026-12-31 00:00 EURNZD  REV_NOROLL           NO_TRADE               z=-0.02 inside +/-1.5 | saw O=1.98187 H=1.98288 L=1.9788 C=1.98175
+[DATA] GBPCHF  1h rows=4255 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.10334
+  2026-12-31 00:00 GBPCHF  REVERSAL             NO_TRADE               z=-0.45 inside +/-1.5 | saw O=1.10339 H=1.10371 L=1.10161 C=1.10334
+  2026-12-31 00:00 GBPCHF  TREND                HOLD                   SHORT bar 17/30 | unrealised -3.3 pips gross | saw O=1.10339 H=1.10371 L=1.10161 C=1.10334
+  2026-12-31 00:00 GBPCHF  REV_Z2               NO_TRADE               z=-0.45 inside +/-2.0 | saw O=1.10339 H=1.10371 L=1.10161 C=1.10334
+  2026-12-31 00:00 GBPCHF  REV_SMART            NO_TRADE               z=-0.45 inside +/-1.5 | saw O=1.10339 H=1.10371 L=1.10161 C=1.10334
+  2026-12-31 00:00 GBPCHF  REV_NOROLL           NO_TRADE               z=-0.45 inside +/-1.5 | saw O=1.10339 H=1.10371 L=1.10161 C=1.10334
+[DATA] GBPAUD  1h rows=4258 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.96235
+  2026-12-31 00:00 GBPAUD  REVERSAL             NO_TRADE               z=+0.36 inside +/-1.5 | saw O=1.96288 H=1.96384 L=1.96002 C=1.96235
+  2026-12-31 00:00 GBPAUD  TREND                HOLD                   SHORT bar 17/30 | unrealised +31.3 pips gross | saw O=1.96288 H=1.96384 L=1.96002 C=1.96235
+  2026-12-31 00:00 GBPAUD  REV_Z2               NO_TRADE               z=+0.36 inside +/-2.0 | saw O=1.96288 H=1.96384 L=1.96002 C=1.96235
+  2026-12-31 00:00 GBPAUD  REV_SMART            NO_TRADE               z=+0.36 inside +/-1.5 | saw O=1.96288 H=1.96384 L=1.96002 C=1.96235
+  2026-12-31 00:00 GBPAUD  REV_NOROLL           NO_TRADE               z=+0.36 inside +/-1.5 | saw O=1.96288 H=1.96384 L=1.96002 C=1.96235
+[DATA] GBPCAD  1h rows=4258 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.83147
+  2026-12-31 00:00 GBPCAD  REVERSAL             NO_TRADE               z=-0.55 inside +/-1.5 | saw O=1.83189 H=1.83352 L=1.8305 C=1.83147
+  2026-12-31 00:00 GBPCAD  TREND                HOLD                   SHORT bar 17/30 | unrealised +10.1 pips gross | saw O=1.83189 H=1.83352 L=1.8305 C=1.83147
+  2026-12-31 00:00 GBPCAD  REV_Z2               NO_TRADE               z=-0.55 inside +/-2.0 | saw O=1.83189 H=1.83352 L=1.8305 C=1.83147
+  2026-12-31 00:00 GBPCAD  REV_SMART            NO_TRADE               z=-0.55 inside +/-1.5 | saw O=1.83189 H=1.83352 L=1.8305 C=1.83147
+  2026-12-31 00:00 GBPCAD  REV_NOROLL           NO_TRADE               z=-0.55 inside +/-1.5 | saw O=1.83189 H=1.83352 L=1.8305 C=1.83147
+[DATA] GBPNZD  1h rows=4251 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=2.37478
+  2026-12-31 00:00 GBPNZD  REVERSAL             NO_TRADE               z=+0.12 inside +/-1.5 | saw O=2.37502 H=2.37702 L=2.37134 C=2.37478
+  2026-12-31 00:00 GBPNZD  TREND                HOLD                   SHORT bar 17/30 | unrealised +14.6 pips gross | saw O=2.37502 H=2.37702 L=2.37134 C=2.37478
+  2026-12-31 00:00 GBPNZD  REV_Z2               NO_TRADE               z=+0.12 inside +/-2.0 | saw O=2.37502 H=2.37702 L=2.37134 C=2.37478
+  2026-12-31 00:00 GBPNZD  REV_SMART            NO_TRADE               z=+0.12 inside +/-1.5 | saw O=2.37502 H=2.37702 L=2.37134 C=2.37478
+  2026-12-31 00:00 GBPNZD  REV_NOROLL           NO_TRADE               z=+0.12 inside +/-1.5 | saw O=2.37502 H=2.37702 L=2.37134 C=2.37478
+[DATA] AUDNZD  1h rows=4253 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=1.21015
+  2026-12-31 00:00 AUDNZD  REVERSAL             NO_TRADE               z=-0.30 inside +/-1.5 | saw O=1.20983 H=1.21119 L=1.20787 C=1.21015
+  2026-12-31 00:00 AUDNZD  TREND                HOLD                   SHORT bar 17/30 | unrealised -11.3 pips gross | saw O=1.20983 H=1.21119 L=1.20787 C=1.21015
+  2026-12-31 00:00 AUDNZD  REV_Z2               NO_TRADE               z=-0.30 inside +/-2.0 | saw O=1.20983 H=1.21119 L=1.20787 C=1.21015
+  2026-12-31 00:00 AUDNZD  REV_SMART            NO_TRADE               z=-0.30 inside +/-1.5 | saw O=1.20983 H=1.21119 L=1.20787 C=1.21015
+  2026-12-31 00:00 AUDNZD  REV_NOROLL           NO_TRADE               z=-0.30 inside +/-1.5 | saw O=1.20983 H=1.21119 L=1.20787 C=1.21015
+[DATA] AUDCAD  1h rows=4259 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.93324
+  2026-12-31 00:00 AUDCAD  REVERSAL             NO_TRADE               z=-0.79 inside +/-1.5 | saw O=0.93323 H=0.93448 L=0.9323 C=0.93324
+  2026-12-31 00:00 AUDCAD  TREND                HOLD                   SHORT bar 17/30 | unrealised -9.6 pips gross | saw O=0.93323 H=0.93448 L=0.9323 C=0.93324
+  2026-12-31 00:00 AUDCAD  REV_Z2               NO_TRADE               z=-0.79 inside +/-2.0 | saw O=0.93323 H=0.93448 L=0.9323 C=0.93324
+  2026-12-31 00:00 AUDCAD  REV_SMART            NO_TRADE               z=-0.79 inside +/-1.5 | saw O=0.93323 H=0.93448 L=0.9323 C=0.93324
+  2026-12-31 00:00 AUDCAD  REV_NOROLL           NO_TRADE               z=-0.79 inside +/-1.5 | saw O=0.93323 H=0.93448 L=0.9323 C=0.93324
+[DATA] AUDCHF  1h rows=4254 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.56224
+  2026-12-31 00:00 AUDCHF  REVERSAL             NO_TRADE               z=-0.55 inside +/-1.5 | saw O=0.56208 H=0.56234 L=0.5605 C=0.56224
+  2026-12-31 00:00 AUDCHF  TREND                HOLD                   SHORT bar 17/30 | unrealised -11.3 pips gross | saw O=0.56208 H=0.56234 L=0.5605 C=0.56224
+  2026-12-31 00:00 AUDCHF  REV_Z2               NO_TRADE               z=-0.55 inside +/-2.0 | saw O=0.56208 H=0.56234 L=0.5605 C=0.56224
+  2026-12-31 00:00 AUDCHF  REV_SMART            NO_TRADE               z=-0.55 inside +/-1.5 | saw O=0.56208 H=0.56234 L=0.5605 C=0.56224
+  2026-12-31 00:00 AUDCHF  REV_NOROLL           NO_TRADE               z=-0.55 inside +/-1.5 | saw O=0.56208 H=0.56234 L=0.5605 C=0.56224
+[DATA] NZDCAD  1h rows=4253 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.77102
+  2026-12-31 00:00 NZDCAD  REVERSAL             NO_TRADE               z=-0.52 inside +/-1.5 | saw O=0.7712 H=0.77285 L=0.76987 C=0.77102
+  2026-12-31 00:00 NZDCAD  TREND                HOLD                   LONG bar 17/30 | unrealised +0.3 pips gross | saw O=0.7712 H=0.77285 L=0.76987 C=0.77102
+  2026-12-31 00:00 NZDCAD  REV_Z2               NO_TRADE               z=-0.52 inside +/-2.0 | saw O=0.7712 H=0.77285 L=0.76987 C=0.77102
+  2026-12-31 00:00 NZDCAD  REV_SMART            NO_TRADE               z=-0.52 inside +/-1.5 | saw O=0.7712 H=0.77285 L=0.76987 C=0.77102
+  2026-12-31 00:00 NZDCAD  REV_NOROLL           NO_TRADE               z=-0.52 inside +/-1.5 | saw O=0.7712 H=0.77285 L=0.76987 C=0.77102
+[DATA] NZDCHF  1h rows=4256 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.46447
+  2026-12-31 00:00 NZDCHF  REVERSAL             NO_TRADE               z=-0.44 inside +/-1.5 | saw O=0.46436 H=0.46458 L=0.46211 C=0.46447
+  2026-12-31 00:00 NZDCHF  TREND                HOLD                   LONG bar 17/30 | unrealised +3.8 pips gross | saw O=0.46436 H=0.46458 L=0.46211 C=0.46447
+  2026-12-31 00:00 NZDCHF  REV_Z2               NO_TRADE               z=-0.44 inside +/-2.0 | saw O=0.46436 H=0.46458 L=0.46211 C=0.46447
+  2026-12-31 00:00 NZDCHF  REV_SMART            NO_TRADE               z=-0.44 inside +/-1.5 | saw O=0.46436 H=0.46458 L=0.46211 C=0.46447
+  2026-12-31 00:00 NZDCHF  REV_NOROLL           NO_TRADE               z=-0.44 inside +/-1.5 | saw O=0.46436 H=0.46458 L=0.46211 C=0.46447
+[DATA] CADCHF  1h rows=4262 last 1h=2026-12-31 02:00 | completed 4h bars=1099 last 4h close=2026-12-31 00:00 C=0.60236
+  2026-12-31 00:00 CADCHF  REVERSAL             NO_TRADE               z=+0.03 inside +/-1.5 | saw O=0.60221 H=0.60245 L=0.60059 C=0.60236
+  2026-12-31 00:00 CADCHF  TREND                HOLD                   LONG bar 17/30 | unrealised +5.1 pips gross | saw O=0.60221 H=0.60245 L=0.60059 C=0.60236
+  2026-12-31 00:00 CADCHF  REV_Z2               NO_TRADE               z=+0.03 inside +/-2.0 | saw O=0.60221 H=0.60245 L=0.60059 C=0.60236
+  2026-12-31 00:00 CADCHF  REV_SMART            NO_TRADE               z=+0.03 inside +/-1.5 | saw O=0.60221 H=0.60245 L=0.60059 C=0.60236
+  2026-12-31 00:00 CADCHF  REV_NOROLL           NO_TRADE               z=+0.03 inside +/-1.5 | saw O=0.60221 H=0.60245 L=0.60059 C=0.60236
+[ASIA] nothing to evaluate: today's session is final after 15:15 UTC (last final day 2026-12-30)
+[RESULT] paper trades closed this run: 21
 
